@@ -1,13 +1,12 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Astra Phone Bridge · Android Gateway</title>
 <style>body{font:1.05rem/1.55 system-ui,sans-serif;max-width:47rem;margin:3rem auto;padding:0 1rem}code{overflow-wrap:anywhere}li{margin:.6rem 0}</style>
-<main><h1>Astra Android Gateway</h1><p>The iPhone client is listed in TestFlight as Astra Phone Bridge. Cellular calling uses the SIM in a separate Android phone. TestFlight installs the iPhone client only.</p>
-<h2>Downloads</h2>
-<!-- Replace this listing with each approved Android release. Keep previous APKs and relinking archives at their original URLs. -->
-<h3>Beta / Testing · Android 1.0.2 (build 12)</h3>
-<p>Includes the new orbital Astra launcher icon, a version footer, and the blue accent. The Gateway stops extra Live Activity status reports and wake hints when the iPhone opts out. Screen-off network control improvements remain in beta testing.</p>
-<p><a href="Astra-1.0.2-Android-build12.apk" download>Download Astra 1.0.2 beta for Android (build 12)</a><br><a href="Astra-1.0.2-Android-build12-Relinking.zip" download>Download build 12 licenses, SPAKE2 library sources and relinking tools</a></p>
-<p>Package <code>com.astra.phone</code><br>APK SHA-256 <code>48f543b4146c28ed52c6956af9585b3181aec1ecef3d1c2242b7433711d94e7a</code><br>Relinking ZIP SHA-256 <code>86217925e06817f75ed4e167347b47c190678d8d91dfea29455a27b1939a3453</code></p>
+<main><h1>Astra Android Gateway</h1><h2>Latest Beta / Testing · Astra Android 1.0.2 (build 22)</h2>
+<p><strong><a href="Astra-1.0.2-Android-build22.apk" download>Download Astra Android 1.0.2 — Build 22 (Beta)</a></strong><br><a href="Astra-1.0.2-Android-build22-Relinking.zip" download>Download build 22 licenses, SPAKE2 sources and relinking tools</a></p>
+<p>The Gateway includes a native Phone app with Favorites, Recents, Contacts, Keypad and Settings. Local outgoing calls use the updated call screen. This beta improves Android screen wake and call volume handling during iPhone-owned calls.</p>
+<p>Choose the system permissions for the features you use. Pairing the helper does not grant phone, SMS or contacts access. Use your default Android SMS app to delete messages or change their read status.</p>
+<p>Package <code>com.astra.phone</code><br>APK SHA-256 <code>84b1facf9c32520ab0febe0c49c3a84ad43b28390ff22e7bebe434f9733c78db</code><br>Relinking ZIP SHA-256 <code>a7cfe67b16ac380787e6361dfdaa7193bfa6ff868e25dc36f504bff9f3005e95</code></p>
+<p>The iPhone client is listed in TestFlight as Astra Phone Bridge. Cellular calling uses the SIM in a separate Android phone. TestFlight installs the iPhone client only.</p>
 <h2>Set up the two phones</h2><p>Use an iPhone with iOS 16 or later and a SIM-equipped Android phone within Bluetooth range. Wireless debugging setup requires Android 11 or later and a trusted Wi-Fi network. Carrier audio was validated on the Samsung SM-S938B running Android 17, firmware S938BXXUDDZJB. Other devices may support call controls without supporting bridged audio.</p>
 <ol><li>Install the Gateway APK on the Android test phone. If prompted, allow its installation from the download source. Open Astra and follow Setup. Select Astra as the default phone app. Review phone, SMS, contacts, call-log, Bluetooth and notification permissions for the features you will use. Follow the battery settings step for background operation.</li>
 <li>For bridged audio, enable Android Developer options. On Samsung, open Settings → About phone → Software information and tap Build number seven times. In Astra’s Wireless debugging step, tap Pair. Enable Wireless debugging on trusted Wi-Fi and choose Pair device with pairing code. Enter Android’s code only in Astra’s local notification. Confirm the audio helper is running. This authorizes a helper on the Android phone using Android’s debugging service.</li>
