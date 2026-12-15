@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Install Astra on Android and iPhone, pair your phones, and check calls, messages and contacts.">
+  <title>How to Setup | Astra Phone Bridge</title>
+  <link rel="icon" href="images/astra-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to instructions</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="brand" href="../"><img src="images/astra-icon.webp" width="36" height="36" alt=""> Astra Phone Bridge</a>
+      <a class="home" href="../">Downloads</a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <header class="intro">
+      <h1>How to Setup</h1>
+      <p>Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
+      <div class="actions">
+        <a class="button primary" href="#before-you-start">Start setup</a>
+        <a class="button" href="#troubleshooting">Troubleshoot a connection</a>
+      </div>
+    </header>
+    <div class="guide">
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">On this page</h2>
+        <ol>
+          <li><a href="#welcome">Welcome to Astra</a></li>
+          <li><a href="#before-you-start">Before you start</a></li>
+          <li><a href="#install-android">Install on Android</a></li>
+          <li><a href="#install-iphone">Install on iPhone</a></li>
+          <li><a href="#android-permissions">Android permissions</a></li>
+          <li><a href="#default-apps">Default phone and SMS apps</a></li>
+          <li><a href="#developer-options">Developer options</a></li>
+          <li><a href="#wireless-debugging">Wireless debugging</a></li>
+          <li><a href="#audio-helper">Audio helper</a></li>
+          <li><a href="#battery-settings">Battery and background</a></li>
+          <li><a href="#prepare-iphone">Prepare your iPhone</a></li>
+          <li><a href="#pair">Pair your devices</a></li>
+          <li><a href="#connection">Verify your connection</a></li>
+          <li><a href="#first-call">Make your first call</a></li>
+          <li><a href="#messages">Messages and contacts</a></li>
+          <li><a href="#sharing">Optional internet sharing</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#report">Send a diagnostic report</a></li>
+        </ol>
+      </nav>
+      <div class="chapters">
+        <section class="chapter" id="welcome">
+          <h2><span aria-hidden="true">01</span> Welcome to Astra</h2>
+          <p>Your Android phone is the <strong>Gateway</strong>. It holds the SIM and handles carrier calls and SMS. The Astra iPhone app uses a Bluetooth connection to that phone. After setup, you can control calls, use supported SMS features, and see contacts shared by the Gateway. Call audio on the iPhone depends on the Android phone and the Audio helper.</p>
+          <p>Install Astra on both phones, complete Android setup, link the phones, then try a call and a message.</p>
+        </section>
+
+        <section class="chapter" id="before-you-start">
+          <h2><span aria-hidden="true">02</span> Before you start</h2>
+          <ul>
+            <li><strong>Android phone:</strong> The Gateway package requires Android 8 or later. The standard Wireless debugging audio setup below requires Android 11 or later. Audio support also depends on the phone’s software.</li>
+            <li><strong>iPhone:</strong> The reviewed Astra builds target iOS 16 or later. Check TestFlight eligibility for the beta offered to you. The Apple accessory setup flow requires iOS 18 or later. The prompts and order can vary with the installed beta and iOS version.</li>
+            <li><strong>During setup:</strong> Use internet access to install the apps, turn Bluetooth on for both phones, and keep them close and charged. Connect Android to trusted Wi-Fi for Wireless debugging.</li>
+            <li><strong>During use:</strong> Keep Android powered on and within Bluetooth range. Use an active SIM with voice and SMS service on Android for carrier features. The two apps communicate over Bluetooth. Wi-Fi can still be needed to start or recover the helper.</li>
+          </ul>
+        </section>
+
+        <section class="chapter" id="install-android">
+          <h2><span aria-hidden="true">03</span> Install Astra on Android <span class="platform">Android</span></h2>
+          <ol>
+            <li>On Android, open the <a href="../">official Astra download page</a> and tap the featured Android download.</li>
+            <li>Open the downloaded APK. If Android asks for permission to install from your browser or file manager, verify the download came from the official page, then follow Android’s confirmation for that source. You can turn the source permission off after installation.</li>
+            <li>Tap <strong>Install</strong> or <strong>Update</strong>, then <strong>Open</strong>. For an update, install over the existing Astra app so Android keeps its data. If Android refuses an update, keep the installed copy and contact support.</li>
+          </ol>
+          <p class="notice warning"><strong>If Android blocks the APK:</strong> Keep Play Protect and device security policies enabled. See <a href="#troubleshooting">Troubleshooting</a> for the next steps.</p>
+        </section>
+
+        <section class="chapter" id="install-iphone">
+          <h2><span aria-hidden="true">04</span> Install Astra on iPhone <span class="platform">iPhone</span></h2>
+          <ol>
+            <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store.</li>
+            <li>On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
+            <li>Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. You can see your Astra version in <strong>Link</strong>.</li>
+          </ol>
+          <p class="notice"><strong>Using a different beta?</strong> TestFlight supplies the build available to you. Follow the prompts on your phone if the pairing screens appear in a different order.</p>
+        </section>
+
+        <section class="chapter" id="android-permissions">
+          <h2><span aria-hidden="true">05</span> Android permissions <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>In Astra, open <strong>Settings</strong> and find <strong>Setup</strong>. Under <strong>Permissions</strong>, tap <strong>Grant</strong>. Android may group prompts by permission type.</p>
+              <dl class="permissions">
+              <dt>Nearby devices</dt><dd>Lets Astra find, be found by, and connect to the iPhone over Bluetooth on Android 12 and later. Pairing needs this access.</dd>
+              <dt>Notifications</dt><dd>Shows connection status and setup actions. Allow notifications on Android 13 and later if you will enter a Wireless debugging code through Astra’s notification.</dd>
+              <dt>Contacts</dt><dd>Lets Astra show and sync the Android contact list. Without it, contact names and the address book may be unavailable in Astra.</dd>
+              <dt>Phone and call logs</dt><dd>Support call control, SIM information and call history. Turning off access can limit call controls or the details the iPhone receives.</dd>
+              <dt>SMS</dt><dd>Supports reading, receiving and sending carrier messages within the access Android grants. Without it, the corresponding SMS features are restricted.</dd>
+              </dl>
+              <p>If you skipped a prompt, use the <strong>Settings</strong> action below <strong>Permissions</strong>, or open Android <strong>Settings → Apps → Astra → Permissions</strong>. Only grant access for features you intend to use. The microphone permission for speaking into the iPhone is handled on the iPhone.</p>
+            </div>
+            <div class="shot-stack">
+              <figure class="shot">
+                <a href="images/android-setup-permissions.webp">
+                  <img src="images/android-setup-permissions.webp" width="676" height="752" loading="lazy" decoding="async" alt="Android Astra Setup with the Permissions step, Grant button and Settings button.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>In Android Astra, open Settings and tap Grant in the Permissions step.</figcaption>
+              </figure>
+              <figure class="shot">
+                <a href="images/android-nearby-devices-prompt.webp">
+                  <img src="images/android-nearby-devices-prompt.webp" width="640" height="548" loading="lazy" decoding="async" alt="Android Nearby devices prompt asking whether to allow Astra to find and connect to nearby devices.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Allow Nearby devices when Android asks so the iPhone can find the Gateway.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter" id="default-apps">
+          <h2><span aria-hidden="true">06</span> Default phone and SMS apps <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>Default phone app for calls</h3>
+              <p>In <strong>Setup → Default phone app</strong>, tap <strong>Set</strong>. Choose <strong>Astra</strong> in Android’s role prompt and tap <strong>Set as default</strong>. Android then uses Astra as its default dialer, which lets the paired iPhone place and answer calls through the Gateway.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-default-phone-confirmation.webp">
+                <img src="images/android-default-phone-confirmation.webp" width="640" height="548" loading="lazy" decoding="async" alt="Android default phone prompt listing Astra and the current Phone app, with a Set as default button.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Choose Astra, then tap Set as default.</figcaption>
+            </figure>
+          </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>Default messaging app (optional)</h3>
+              <p>For full SMS management from the iPhone, tap <strong>Set</strong> beside <strong>Default messaging app</strong>, read Astra’s explanation, and choose <strong>Astra</strong> in Android’s prompt. This changes which app handles Android messages. MMS stays on Android, and switching from Google Messages may affect RCS. You can change back in Android’s default-app settings. Basic SMS features depend on the SMS access Android grants.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-default-sms-confirmation.webp">
+                <img src="images/android-default-sms-confirmation.webp" width="640" height="548" loading="lazy" decoding="async" alt="Android default SMS prompt listing Astra and the current Messages app.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Choose Astra only if you want to make it your Android messaging app.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="chapter" id="developer-options">
+          <h2><span aria-hidden="true">07</span> Developer options <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>Complete <a href="#battery-settings">Unrestricted battery use</a> first to follow Astra’s setup order.</p>
+              <p>Enable Developer options if you want to set up the Audio helper with Wireless debugging on Android 11 or later. In Android Settings, find <strong>Build number</strong> and tap it seven times. Confirm your device PIN if Android asks.</p>
+              <ul>
+                <li><strong>Pixel and many Android phones:</strong> <strong>Settings → About phone → Build number</strong>. Developer options usually appears under <strong>System</strong>.</li>
+                <li><strong>Samsung Galaxy:</strong> <strong>Settings → About phone → Software information → Build number</strong>. Return to the main Settings list to find <strong>Developer options</strong>.</li>
+              </ul>
+              <p>Leave unrelated options alone. See <a href="https://developer.android.com/studio/debug/dev-options">Android’s Developer options guide</a> if your settings are arranged differently.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-build-number-row.webp">
+                <img src="images/android-build-number-row.webp" width="650" height="54" loading="lazy" decoding="async" alt="Build number label in the Android About device screen.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Tap the Build number row seven times.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="chapter" id="wireless-debugging">
+          <h2><span aria-hidden="true">08</span> Wireless debugging <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>This step authorizes Astra’s Audio helper on the Android phone. <a href="#pair">Pair your devices</a> is the separate Bluetooth step for linking your iPhone.</p>
+              <ol>
+                <li>Connect Android to trusted Wi-Fi. In Astra, tap <strong>Pair</strong> beside <strong>Wireless debugging</strong>. Astra opens Developer options and posts a <strong>Wireless debugging pairing</strong> notification. Check <a href="#android-permissions">notification access</a> if it does not appear.</li>
+                <li>In Android Settings, turn on <strong>Wireless debugging</strong> and tap its row. If Android asks whether to allow debugging on this network, approve only a trusted Wi-Fi network.</li>
+                <li>Tap <strong>Pair device with pairing code</strong> (some Android versions say <strong>Pair using pairing code</strong>). Keep the six-digit code visible. Pull down the notification shade, tap <strong>Enter code</strong> in Astra’s notification, enter the code, and submit it there.</li>
+                <li>Return to Astra and look for the <strong>Audio helper</strong> to show <strong>Running</strong>. If the code expires or the pairing screen closes, open it again for a new code.</li>
+              </ol>
+              <p class="notice warning"><strong>Keep the code private.</strong> Enter it only in Astra on the same Android phone. Leave unrelated devices unpaired and keep debugging off when you no longer need it. Switching it off can stop the Audio helper.</p>
+            </div>
+            <div class="shot-stack">
+              <figure class="shot">
+                <a href="images/android-wireless-debugging-setup.webp">
+                  <img src="images/android-wireless-debugging-setup.webp" width="660" height="350" loading="lazy" decoding="async" alt="The Wireless debugging setup row with the Pair button in Astra.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Start with Pair in Astra’s Wireless debugging setup row.</figcaption>
+              </figure>
+              <figure class="shot">
+                <a href="images/android-wireless-debugging-switch.webp">
+                  <img src="images/android-wireless-debugging-switch.webp" width="670" height="102" loading="lazy" decoding="async" alt="Android Developer options showing the Wireless debugging switch off.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>In Developer options, look for Wireless debugging. Turn it on only for the helper setup.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter" id="audio-helper">
+          <h2><span aria-hidden="true">09</span> Astra Audio helper <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>The helper carries call audio to and from the iPhone on supported Android phones. Astra tries to start it after Wireless debugging pairs. If it shows <strong>Stopped</strong>, confirm Wi-Fi and Wireless debugging are on, then tap <strong>Start</strong> in <strong>Audio helper</strong>. Android may switch Wireless debugging off after a restart or Wi-Fi loss. Turn it back on if prompted and unlock Android after a restart.</p>
+              <p><strong>Optional:</strong> You can enable <strong>Automatic helper recovery</strong> after Android permissions are set and the helper has run. It gives Astra Android’s broader permission to modify secure system settings. Astra uses that permission to request Wireless debugging when needed. Android still controls network approval, and recovery can depend on the phone and network.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-audio-helper.webp">
+                <img src="images/android-audio-helper.webp" width="668" height="182" loading="lazy" decoding="async" alt="Astra Call audio settings showing the Audio helper in the Stopped state and a Start button.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>If the Audio helper shows Stopped, check Wireless debugging, then tap Start.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="chapter" id="battery-settings">
+          <h2><span aria-hidden="true">10</span> Battery and background <span class="platform">Android</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>In Astra’s <strong>Setup</strong>, tap <strong>Set</strong> beside <strong>Unrestricted battery use</strong> and confirm Android’s prompt. You can do this before Wireless debugging, as shown in the app’s numbered setup. It helps Android keep the Gateway available in the background. If your phone has extra battery controls, check that Astra is permitted to run in the background. Settings vary by manufacturer.</p>
+              <p>On Android versions that show <strong>Full-screen incoming calls</strong> in Setup, use its <strong>Settings</strong> action if you want the Android incoming-call screen to appear while locked. Keep the Gateway charged and nearby and avoid force-stopping Astra.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-unrestricted-battery.webp">
+                <img src="images/android-unrestricted-battery.webp" width="660" height="209" loading="lazy" decoding="async" alt="Astra’s Unrestricted battery use row with a Set button.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>In Astra Setup, tap Set beside Unrestricted battery use.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="chapter" id="prepare-iphone">
+          <h2><span aria-hidden="true">11</span> Prepare your iPhone <span class="platform">iPhone</span></h2>
+          <p>Turn on Bluetooth, open Astra, and select <strong>Link</strong>. Allow Bluetooth when requested so Astra can reach the Android phone. When you select the scanner, allow camera use so Astra can read the Android QR code. Approve access to the intended accessory if iOS asks.</p>
+          <p>Allow notifications if you want Astra alerts, and allow microphone access when asked if you want to speak through the iPhone during calls. Astra’s synchronized contacts come from the Android Gateway. You can review denied access later under <strong>Settings → Apps → Astra</strong> on current iOS versions.</p>
+        </section>
+
+        <section class="chapter" id="pair">
+          <h2><span aria-hidden="true">12</span> Pair your devices <span class="platform">Both phones</span></h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <ol class="pair-steps">
+                <li><strong>Android:</strong> Open Astra and tap <strong>Settings</strong>. Find <strong>iPhone Link</strong>. Tap <strong>Pair iPhone</strong>. Wait for the QR code, then leave the screen open. The code is single-use and expires after five minutes.</li>
+                <li><strong>iPhone:</strong> Open Astra, tap <strong>Link → Scan Pairing Code</strong>, and scan the QR code displayed by the Android phone.</li>
+                <li><strong>iPhone:</strong> If Astra or iOS shows an accessory picker, choose the Android phone displaying your code. Confirm the device name when several phones are nearby. If you cannot identify the intended phone, cancel.</li>
+                <li><strong>Both phones:</strong> If Bluetooth displays numbers, compare them before tapping <strong>Pair</strong> on each phone. Decline if the numbers differ. Confirm any remaining approval prompt for the intended phone and keep both phones close while Astra completes the link.</li>
+                <li><strong>Both phones:</strong> Look for the connected state. Give the first contacts and message sync time to finish. If iPhone shows <strong>Scan Again</strong> after a cancelled or expired setup, start with a fresh <strong>Pair iPhone</strong> code on Android.</li>
+              </ol>
+            </div>
+            <div class="shot-stack">
+              <figure class="shot">
+                <a href="images/android-pair-iphone.webp">
+                  <img src="images/android-pair-iphone.webp" width="672" height="244" loading="lazy" decoding="async" alt="Android Astra iPhone Link showing Not paired and the Pair iPhone button.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>On Android, tap Pair iPhone to open the setup code.</figcaption>
+              </figure>
+              <figure class="shot">
+                <a href="images/android-pairing-qr-redacted.webp">
+                  <img src="images/android-pairing-qr-redacted.webp" width="672" height="1022" loading="lazy" decoding="async" alt="The Android pairing screen showing the five-minute limit. The QR code is permanently obscured.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Leave this screen open while the iPhone scans. The setup code was removed from this image.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter" id="connection">
+          <h2><span aria-hidden="true">13</span> Verify your connection <span class="platform">Both phones</span></h2>
+          <ul>
+            <li><strong>Android:</strong> In Astra, check that the iPhone is connected. If you want call audio on the iPhone, check that the <strong>Audio helper</strong> says <strong>Running</strong>.</li>
+            <li><strong>iPhone:</strong> Open <strong>Link</strong> and check for <strong>Connected</strong>. <strong>Connecting…</strong> means the link is still being established. Keep the phones close and check Bluetooth and app access if it stays there.</li>
+            <li><strong>First sync:</strong> If sync is incomplete, check Android contacts or SMS permissions and use <strong>Retry</strong> when it is offered. Pairing and data sync complete separately.</li>
+          </ul>
+        </section>
+
+        <section class="chapter" id="first-call">
+          <h2><span aria-hidden="true">14</span> Make your first call</h2>
+          <ol>
+            <li>Check for a connected iPhone, an Android SIM with voice service, and Astra as Android’s default phone app. Check the helper and iPhone microphone access if you want audio on the iPhone.</li>
+            <li>On iPhone, use Astra’s keypad or choose a contact. Call someone who has agreed to help you check the setup. Confirm that you can hear them and they can hear you, then end the call.</li>
+            <li>Ask them to call the Android SIM number. Answer on the iPhone if the incoming call appears, and check both audio directions again. On phones where iPhone audio is unavailable, use Android for the conversation.</li>
+          </ol>
+        </section>
+
+        <section class="chapter" id="messages">
+          <h2><span aria-hidden="true">15</span> Messages and contacts</h2>
+          <p>Open <strong>Contacts</strong> in Astra on iPhone to check the Android contacts that have synced. In <strong>Messages</strong>, start a conversation or select an existing one, choose the recipient, and send a short SMS. Ask the recipient to reply and check that the reply appears in Astra.</p>
+          <p>If messages are missing, confirm the Android SIM can send and receive SMS, the phones are connected, and Astra has the needed Android SMS permissions. For actions like deleting messages or changing read status from iPhone, use the <a href="#default-apps">optional default messaging role</a> where available.</p>
+        </section>
+
+        <section class="chapter" id="sharing">
+          <h2><span aria-hidden="true">16</span> Bluetooth tethering and internet sharing</h2>
+          <p>Internet sharing is optional. Astra’s normal Bluetooth pairing is for the phone connection. The current public beta notes list Bluetooth internet sharing and reconnection after leaving Bluetooth range as under investigation. Leave tethering off during initial setup and consult the <a href="../">current public release notes</a> before trying it.</p>
+        </section>
+
+        <section class="chapter" id="troubleshooting">
+          <h2><span aria-hidden="true">17</span> Troubleshooting</h2>
+          <details><summary>Android won’t install or update Astra</summary><p>Confirm you used the official download page and that the download finished. If Android, Play Protect or a managed-device policy blocks installation, keep protections enabled. Keep the existing app and send the exact error to <a href="#report">Astra support</a>.</p></details>
+          <details><summary>The Android phone doesn’t appear, or iOS says “Cannot Add Accessory”</summary><p>Keep both phones unlocked and nearby. Check Bluetooth and Astra’s Nearby devices or Bluetooth access, then leave the Android QR screen open. Cancel if the intended phone is missing or unclear, make a fresh QR code and scan it again.</p></details>
+          <details><summary>The code expired, or pairing was interrupted</summary><p>Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from <strong>Link</strong>. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
+          <details><summary>One phone is connected and the other is still connecting</summary><p>Keep the phones close, return to Astra on both, check Bluetooth access and give the link time to recover. If it stays stuck, capture reports from the same attempt before changing the pairing.</p></details>
+          <details><summary>The helper stopped or Wireless debugging was lost</summary><p>Unlock Android, return to trusted Wi-Fi and check whether Wireless debugging is on. Return to Astra and use <strong>Start</strong> if the helper stays stopped. Keep its saved Wireless debugging pairing unless Astra says a fresh one is needed.</p></details>
+          <details><summary>Incoming calls or notifications are missing</summary><p>Check that the Android SIM receives the call, Astra holds the default phone role, both devices show a link, and notifications are allowed. Review Focus or Do Not Disturb. If it happens while locked, include that detail in the report.</p></details>
+          <details><summary>Audio only works in one direction</summary><p>Check the helper state, iPhone microphone access, the call’s mute button, and the selected audio route. Use Android for the conversation if iPhone audio is unavailable. Report which side could hear, the route used, and whether Android could complete the call.</p></details>
+          <details><summary>SMS or contacts are unavailable</summary><p>Check the Android SIM, Astra’s SMS or Contacts permission, and first-sync status. If the missing action edits or deletes a message, review the optional default messaging role.</p></details>
+          <details><summary>Bluetooth tethering is unavailable</summary><p>Check the current release notes for support on your build. Turn off tethering if it interferes with calls or messages, then check whether the ordinary Astra connection recovers.</p></details>
+        </section>
+
+        <section class="chapter" id="report">
+          <h2><span aria-hidden="true">18</span> Send a diagnostic report</h2>
+          <div class="illustrated">
+            <div class="step-copy">
+              <ol>
+                <li>Repeat the issue once if it is safe to do so. Export the reports from both phones immediately after the same attempt.</li>
+                <li><strong>Android:</strong> In Astra settings, find <strong>Help → Send a problem report</strong>. Use the Android share sheet to save or share the generated report.</li>
+                <li><strong>iPhone:</strong> Open <strong>Link → Link log</strong> and tap the <strong>Share</strong> icon.</li>
+                <li>Include each phone’s model, OS version and Astra version, the steps you took, and the error you saw. If you attach a screenshot, remove private details first. Review both reports and send them privately through <a href="mailto:m.mohammad021.2@gmail.com">Astra support</a>.</li>
+              </ol>
+            </div>
+            <figure class="shot">
+              <a href="images/android-send-problem-report.webp">
+                <img src="images/android-send-problem-report.webp" width="668" height="105" loading="lazy" decoding="async" alt="Send a problem report button in Android Astra.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Use Send a problem report on Android, then choose a private destination.</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a href="../">Back to Astra downloads</a>
+    <a href="../privacy/">Privacy policy</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
