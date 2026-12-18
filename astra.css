@@ -1,0 +1,213 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --text: #101725;
+  --soft: #48566c;
+  --link: #0566da;
+  --blue: #0669df;
+  --line: #e1e7f0;
+  --pale: #eaf3ff;
+  --wash: #f6f9fd;
+  --glow: #c8e3ff;
+  --ring: #378bf626;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0e15;
+    --text: #f4f7ff;
+    --soft: #b7c3d6;
+    --link: #70b1ff;
+    --line: #243146;
+    --pale: #142a47;
+    --wash: #101926;
+    --glow: #153960;
+    --ring: #78b9ff26;
+  }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, figure, p { margin: 0 }
+h1, h2, h3 { line-height: 1.13; letter-spacing: -.042em }
+h1 { font-size: clamp(2.6rem, 11vw, 4.65rem); line-height: 1.03; letter-spacing: -.058em; font-weight: 750 }
+h1 span { color: var(--link) }
+h2 { font-size: clamp(2rem, 3.6vw, 3rem) }
+h3, .features h2 { font-size: 1.24rem; letter-spacing: -.025em; line-height: 1.3 }
+p, figcaption { color: var(--soft); margin-top: .65rem }
+strong { color: var(--text) }
+a { color: var(--link); text-underline-offset: .2em }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 4px }
+.skip { position: absolute; z-index: 2; background: var(--bg); padding: 1rem; left: 1rem; top: -10rem }
+.skip:focus { top: 1rem }
+.wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto }
+header, .hero { border-bottom: 1px solid var(--line) }
+.bar, nav, .brand, .actions, .support { display: flex; align-items: center; flex-wrap: wrap }
+.bar, .support { gap: .45rem 1.5rem }
+.bar { padding-block: .9rem }
+.bar, .bar nav { justify-content: center }
+.brand, nav a { color: var(--text); text-decoration: none }
+.brand { font-size: 1.16rem; font-weight: 720; gap: .64rem; letter-spacing: -.035em }
+.brand img, .app { border-radius: 23% }
+nav { gap: .2rem 1.15rem; font-weight: 550; font-size: .88rem }
+nav a { padding-block: .48rem }
+nav a:hover { color: var(--link); text-decoration: underline }
+.contact { color: var(--link) }
+.contact span { margin-left: .18em }
+.external { display: inline-block; transform: rotate(-45deg) }
+.hero {
+  background: radial-gradient(ellipse 75% 35% at 50% 80%, var(--glow), transparent),
+              linear-gradient(var(--bg), var(--wash));
+  overflow: clip;
+}
+.split { display: grid; align-items: center; gap: 2rem }
+.split, .start, .install, .support { padding-block: clamp(3rem, 6vw, 6rem) }
+.hero .split { text-align: center; gap: 1rem; padding-bottom: 1rem }
+.hero .split > div:first-child { position: relative; z-index: 1 }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  background: var(--pale);
+  color: var(--link);
+  padding: .3rem .85rem;
+  border-radius: 2rem;
+  margin: 0 0 1.3rem;
+  font-size: .83rem;
+  font-weight: 650;
+}
+.badge::before { content: ""; width: .47rem; height: .47rem; background: currentColor; border-radius: 50% }
+.lead { font-size: clamp(1.05rem, 1.45vw, 1.25rem); margin-top: 1.35rem; max-width: 46ch; line-height: 1.55 }
+.hero .lead, .start .lead { margin-inline: auto }
+.actions { gap: .8rem; margin-top: 1.9rem; justify-content: center }
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .85rem 1.38rem;
+  min-height: 3.3rem;
+  border-radius: 4rem;
+  background: var(--blue);
+  color: #fff;
+  font-size: .96rem;
+  font-weight: 630;
+  letter-spacing: -.015em;
+  text-decoration: none;
+  line-height: 1.4;
+}
+.button svg { width: 1.4rem; height: 1.4rem }
+.contrast { color: var(--bg); background: var(--text) }
+.button:hover { filter: brightness(1.1); transform: translateY(-2px); box-shadow: 0 6px 16px #0f326b26 }
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: transform .2s, box-shadow .2s, filter .2s }
+  nav a { transition: color .18s }
+}
+.art { position: relative; width: min(100%, 34rem); margin: auto }
+.art img, .example img { display: block; position: relative; width: 100%; height: auto }
+.art::before, .art::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--ring);
+  width: 98%;
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.art::after { width: 120% }
+.features, .requirements { display: grid; gap: 2rem; padding-block: 3.6rem }
+.features svg {
+  background: var(--pale);
+  border-radius: 1rem;
+  width: 3.3rem;
+  height: 3.3rem;
+  padding: .76rem;
+  fill: none;
+  stroke: var(--link);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-bottom: .65rem;
+}
+.features p { margin-top: .48rem }
+.tint { background: var(--wash) }
+.steps { list-style: none; padding: 0; counter-reset: step; margin: 2.1rem 0 0 }
+.steps li { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1rem; counter-increment: step }
+.steps li + li { margin-top: 1.6rem }
+.steps li::before {
+  content: counter(step);
+  grid-row: 1 / span 2;
+  background: var(--pale);
+  color: var(--link);
+  font-weight: 680;
+  width: 2rem;
+  height: 2rem;
+  text-align: center;
+  line-height: 2rem;
+  border-radius: 50%;
+}
+.steps h3 { margin-top: .18rem }
+.steps p { margin-top: .15rem }
+.example { text-align: center; width: min(100%, 26rem); margin: auto }
+.example img { border-radius: 1.4rem; box-shadow: 0 14px 35px #0f326b16; border: 1px solid var(--line) }
+figcaption { font-size: .94rem; margin-top: 1.2rem }
+.start, .install { text-align: center; max-width: 58rem }
+.start .lead { max-width: 56ch }
+.requirements { text-align: left; padding-block: 2.1rem }
+.support { justify-content: space-between; gap: 1.5rem }
+.support p { max-width: 60ch }
+footer nav { padding-block: 2rem; justify-content: center; column-gap: 2rem }
+footer a { color: var(--soft) }
+.ios .split { gap: 2.4rem; padding-block: clamp(2.5rem, 5vw, 5rem) }
+.app { margin-bottom: 1rem; box-shadow: 0 8px 20px #046cec24 }
+.ios h1 { font-size: clamp(2rem, 7.8vw, 3.7rem) }
+.ios p:not(.lead) { max-width: 52ch; margin: 1.2rem auto 0 }
+.jump { margin-top: 1.35rem }
+.qr { margin: auto; padding: 1rem 1.2rem 1.55rem; background: white; border-radius: 1.6rem; box-shadow: 0 16px 55px #0d387827 }
+.qr img { display: block; max-width: 100%; height: auto }
+.qr figcaption { color: #273853; font-weight: 550; margin-top: .2rem; text-align: center }
+.install .steps { text-align: left }
+.install li { gap: .9rem 1rem }
+.install li + li { border-top: 1px solid var(--line); padding-top: 1.6rem }
+.install .button { grid-column: 2; justify-self: start; min-width: min(100%, 12rem) }
+@media (max-width: 32rem) {
+  .bar nav { font-size: .82rem; display: grid; grid-template-columns: auto auto; text-align: center; gap: 0 1.3rem }
+  .actions { flex-direction: column }
+  .actions .button { width: min(100%, 19rem) }
+  .features { gap: 1.6rem; padding-block: 2.5rem }
+  .features > div { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem }
+  .features svg { grid-row: span 2 }
+  .features p { font-size: .94rem; margin-top: .2rem }
+}
+@media (min-width: 40rem) {
+  .features, .requirements { grid-template-columns: 1fr 1fr }
+  .install li { grid-template-columns: auto 1fr auto; column-gap: 1.4rem }
+  .install .button { grid-column: 3; align-self: center }
+}
+@media (min-width: 54rem) {
+  .bar { justify-content: space-between; min-height: 4.85rem }
+  .bar nav { column-gap: clamp(1rem, 2.5vw, 2.3rem) }
+  .contact { background: var(--pale); padding-inline: 1.05rem; border-radius: 3rem }
+  .split { grid-template-columns: 1fr 1fr; gap: 3rem }
+  .hero { background: radial-gradient(ellipse 47% 85% at 73% 60%, var(--glow), transparent), linear-gradient(120deg, var(--bg) 15%, var(--wash)) }
+  .hero .split { text-align: left; padding-block: clamp(3rem, 4.3vw, 4.5rem) }
+  .hero .lead, .ios p:not(.lead) { margin-left: 0 }
+  h1 { font-size: clamp(3rem, 5.55vw, 4.65rem) }
+  .actions { justify-content: flex-start }
+  .art { width: 104%; max-width: 39rem }
+  .features { grid-template-columns: repeat(4, 1fr) }
+  .ios .split { grid-template-columns: 1.5fr 1fr }
+  .ios h1 { font-size: min(5.2vw, 3.7rem) }
+  .jump { display: none }
+  .qr { padding: 1.5rem 1.8rem 2rem }
+  .qr img { width: 14rem }
+}
+@media (min-width: 54rem) and (max-width: 64rem) {
+  .actions .button { font-size: .85rem; padding-inline: 1rem }
+}

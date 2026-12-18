@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" fill="none">
+  <defs>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#f8faff"/><stop offset=".04" stop-color="#505a65"/>
+      <stop offset=".09" stop-color="#c5ccd3"/><stop offset=".16" stop-color="#7b8692"/>
+      <stop offset=".83" stop-color="#adb5c2"/><stop offset=".94" stop-color="#535969"/>
+      <stop offset=".98" stop-color="#eceef3"/><stop offset="1" stop-color="#545d69"/>
+    </linearGradient>
+    <linearGradient id="sea" x1=".1" y1="0" x2=".95" y2=".9">
+      <stop stop-color="#86e4e6"/><stop offset=".35" stop-color="#14b6cb"/>
+      <stop offset=".75" stop-color="#0079a7"/><stop offset="1" stop-color="#063671"/>
+    </linearGradient>
+    <linearGradient id="tide" x1="0" y1=".1" x2=".8" y2=".9">
+      <stop stop-color="#affff7"/><stop offset=".32" stop-color="#44d5dd"/>
+      <stop offset=".72" stop-color="#038eb4"/><stop offset="1" stop-color="#01427c"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".1" y1="0" x2=".8" y2="1">
+      <stop stop-color="#9edbff"/><stop offset=".4" stop-color="#348dfa"/>
+      <stop offset=".76" stop-color="#0b46cb"/><stop offset="1" stop-color="#06134f"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".1" y1="0" x2=".7" y2="1">
+      <stop stop-color="#b3ecff"/><stop offset=".2" stop-color="#5abaff"/>
+      <stop offset=".56" stop-color="#1963ec"/><stop offset="1" stop-color="#07156b"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".9" y2=".45">
+      <stop stop-color="white" stop-opacity=".24"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-200%" width="220%" height="500%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="shadow" x="-50%" y="-40%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="14" stdDeviation="13" flood-color="#041f4b" flood-opacity=".28"/>
+    </filter>
+    <clipPath id="android"><rect x="10" y="10" width="207" height="437" rx="26"/></clipPath>
+    <clipPath id="iphone"><rect x="10" y="10" width="209" height="449" rx="34"/></clipPath>
+  </defs>
+
+  <ellipse cx="321" cy="522" rx="199" ry="13" fill="#103268" opacity=".21" filter="url(#blur)"/>
+  <g transform="translate(88 56) rotate(-10 114 228)" filter="url(#shadow)">
+    <rect x="-3" y="88" width="8" height="70" rx="3" fill="url(#frame)" stroke="#4c5764"/>
+    <rect x="-3" y="174" width="8" height="37" rx="3" fill="url(#frame)" stroke="#4c5764"/>
+    <rect width="227" height="457" rx="35" fill="url(#frame)" stroke="#414854"/>
+    <rect x="4" y="3" width="220" height="450" rx="32" fill="#0c1017" stroke="#39404a"/>
+    <g clip-path="url(#android)">
+      <rect width="227" height="457" fill="url(#sea)"/>
+      <path d="M-20 247C14 79 169 206 242 -8H-20Z" fill="url(#tide)"/>
+      <path d="M-20 377C65 207 131 385 259 108V520H-20Z" fill="url(#tide)"/>
+      <path d="M-20 389C62 283 186 417 235 214V500H-20Z" fill="url(#sea)"/>
+      <path d="M-20 395C104 339 172 437 237 332V500H-20Z" fill="url(#tide)"/>
+      <path d="M0 0H224L0 375Z" fill="url(#glass)"/>
+    </g>
+    <circle cx="113.5" cy="24" r="6.5" fill="#080c12"/><circle cx="114" cy="23" r="3" fill="#17283c"/>
+    <g transform="translate(61 191)">
+      <path d="M2 57a51 51 0 0 1 102 0Z" fill="white"/>
+      <path d="M26 17 17 2M80 17 89 2" stroke="white" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#098eb1"><circle cx="30" cy="36" r="4.6"/><circle cx="76" cy="36" r="4.6"/></g>
+    </g>
+  </g>
+
+  <g transform="translate(325 69) rotate(10 114 235)" filter="url(#shadow)">
+    <rect x="224" y="144" width="8" height="62" rx="3" fill="url(#frame)" stroke="#3b4149"/>
+    <rect width="229" height="469" rx="44" fill="url(#frame)" stroke="#3c4653"/>
+    <rect x="3" y="3" width="222" height="462" rx="41" fill="#090c12" stroke="#393e48"/>
+    <g clip-path="url(#iphone)">
+      <rect width="229" height="469" fill="url(#sky)"/>
+      <path d="M-21 -10H249V202C172 38 84 209 -21 54Z" fill="url(#wave)"/>
+      <path d="M-14 145C56 338 185 190 259 399V490H-14Z" fill="url(#wave)"/>
+      <path d="M-10 230C56 371 145 241 242 419V500H-10Z" fill="url(#sky)"/>
+      <path d="M-10 305C69 411 174 290 240 490H-10Z" fill="url(#wave)"/>
+      <path d="M0 0H217L0 394Z" fill="url(#glass)"/>
+    </g>
+    <rect x="80" y="18" width="69" height="20" rx="10" fill="#06080d"/>
+    <circle cx="138" cy="28" r="4" fill="#14233c"/>
+    <path transform="translate(72 181) scale(4)" fill="white" d="M17.05 12.54c-.03-3.1 2.54-4.6 2.65-4.68a5.7 5.7 0 0 0-4.5-2.44c-1.91-.2-3.73 1.13-4.7 1.13-.96 0-2.44-1.1-4.02-1.07-2.06.03-3.97 1.19-5.03 3.03-2.15 3.73-.55 9.24 1.54 12.26 1.02 1.47 2.24 3.13 3.84 3.07 1.54-.06 2.12-1 3.98-1s2.39 1 4.02.97c1.66-.03 2.72-1.5 3.73-2.98 1.17-1.71 1.65-3.38 1.68-3.47-.04-.02-3.16-1.21-3.19-4.82ZM13.96 3.41C14.81 2.38 15.39.96 15.23 0c-1.23.05-2.72.82-3.6 1.85-.79.9-1.49 2.34-1.3 3.7 1.37.1 2.77-.7 3.63-2.14Z"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="318" cy="290" r="51" fill="#fff" fill-opacity=".29" stroke="#fff" stroke-opacity=".6"/>
+    <circle cx="318" cy="290" r="42" fill="#fff"/>
+    <path d="m306 277 25 25-13 11v-46l13 11-25 25" stroke="#0875f5" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.7"/>
+  </g>
+</svg>
