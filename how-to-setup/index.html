@@ -81,7 +81,7 @@
           <ol>
             <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store.</li>
             <li>On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
-            <li>Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. You can see your Astra version in <strong>Link</strong>.</li>
+            <li>Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. Find your version at the bottom of Astra’s <strong>Settings</strong> tab. Some builds call this tab <strong>Link</strong>.</li>
           </ol>
           <p class="notice"><strong>Using a different beta?</strong> TestFlight supplies the build available to you. Follow the prompts on your phone if the pairing screens appear in a different order.</p>
         </section>
@@ -239,75 +239,185 @@
 
         <section class="chapter" id="prepare-iphone">
           <h2><span aria-hidden="true">11</span> Prepare your iPhone <span class="platform">iPhone</span></h2>
-          <p>Turn on Bluetooth, open Astra, and select <strong>Link</strong>. Allow Bluetooth when requested so Astra can reach the Android phone. When you select the scanner, allow camera use so Astra can read the Android QR code. Approve access to the intended accessory if iOS asks.</p>
-          <p>Allow notifications if you want Astra alerts, and allow microphone access when asked if you want to speak through the iPhone during calls. Astra’s synchronized contacts come from the Android Gateway. You can review denied access later under <strong>Settings → Apps → Astra</strong> on current iOS versions.</p>
+          <p class="notice">The iPhone examples show development builds 81 and 82. If your TestFlight build has a <strong>Link</strong> tab, use it wherever this guide says <strong>Settings</strong> in Astra.</p>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>Turn on Bluetooth and open Astra. If you see <strong>Not paired</strong>, you’re ready to start. Tap <strong>Settings</strong> at the bottom right to find <strong>Set up</strong>.</p>
+              <p>When Astra asks to send notifications, tap <strong>Allow</strong> if you want alerts on this iPhone.</p>
+              <p>Allow Bluetooth when asked so Astra can reach the Android phone. The camera reads the QR code during pairing. The microphone carries your voice during calls.</p>
+              <p>To review permissions later, open the iPhone’s <strong>Settings → Apps → Astra</strong>. On older iOS versions, look for Astra in the main Settings list.</p>
+            </div>
+            <div class="shot-stack">
+              <figure class="shot">
+                <a href="images/iphone-settings-tab.webp">
+                  <img src="images/iphone-settings-tab.webp" width="840" height="122" loading="lazy" decoding="async" alt="Astra tab bar with Settings selected at the far right.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Open Settings in Astra on your iPhone.</figcaption>
+              </figure>
+              <figure class="shot">
+                <a href="images/iphone-notifications.webp">
+                  <img src="images/iphone-notifications.webp" width="840" height="600" loading="lazy" decoding="async" alt="iOS asks whether Astra can send notifications, with Don’t Allow and Allow buttons.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Choose whether to receive Astra alerts.</figcaption>
+              </figure>
+            </div>
+          </div>
         </section>
 
         <section class="chapter" id="pair">
           <h2><span aria-hidden="true">12</span> Pair your devices <span class="platform">Both phones</span></h2>
           <div class="illustrated">
             <div class="step-copy">
-              <ol class="pair-steps">
-                <li><strong>Android:</strong> Open Astra and tap <strong>Settings</strong>. Find <strong>iPhone Link</strong>. Tap <strong>Pair iPhone</strong>. Wait for the QR code, then leave the screen open. The code is single-use and expires after five minutes.</li>
-                <li><strong>iPhone:</strong> Open Astra, tap <strong>Link → Scan Pairing Code</strong>, and scan the QR code displayed by the Android phone.</li>
-                <li><strong>iPhone:</strong> If Astra or iOS shows an accessory picker, choose the Android phone displaying your code. Confirm the device name when several phones are nearby. If you cannot identify the intended phone, cancel.</li>
-                <li><strong>Both phones:</strong> If Bluetooth displays numbers, compare them before tapping <strong>Pair</strong> on each phone. Decline if the numbers differ. Confirm any remaining approval prompt for the intended phone and keep both phones close while Astra completes the link.</li>
-                <li><strong>Both phones:</strong> Look for the connected state. Give the first contacts and message sync time to finish. If iPhone shows <strong>Scan Again</strong> after a cancelled or expired setup, start with a fresh <strong>Pair iPhone</strong> code on Android.</li>
-              </ol>
+              <h3>1. Show the code on Android</h3>
+              <p>In Astra, open <strong>Settings</strong>. Under <strong>iPhone Link</strong>, tap <strong>Pair iPhone</strong>.</p>
             </div>
-            <div class="shot-stack">
-              <figure class="shot">
-                <a href="images/android-pair-iphone.webp">
-                  <img src="images/android-pair-iphone.webp" width="672" height="244" loading="lazy" decoding="async" alt="Android Astra iPhone Link showing Not paired and the Pair iPhone button.">
-                  <span>View full-size image</span>
-                </a>
-                <figcaption>On Android, tap Pair iPhone to open the setup code.</figcaption>
-              </figure>
-              <figure class="shot">
-                <a href="images/android-pairing-qr-redacted.webp">
-                  <img src="images/android-pairing-qr-redacted.webp" width="672" height="1022" loading="lazy" decoding="async" alt="The Android pairing screen showing the five-minute limit. The QR code is permanently obscured.">
-                  <span>View full-size image</span>
-                </a>
-                <figcaption>Leave this screen open while the iPhone scans. The setup code was removed from this image.</figcaption>
-              </figure>
-            </div>
+            <figure class="shot">
+              <a href="images/android-pair-iphone.webp">
+                <img src="images/android-pair-iphone.webp" width="672" height="244" loading="lazy" decoding="async" alt="Android Astra iPhone Link showing Not paired and the Pair iPhone button.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>On Android, tap Pair iPhone to open the setup code.</figcaption>
+            </figure>
           </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>2. Keep the Android screen open</h3>
+              <p>Wait for the QR code. It works once and expires in five minutes. Keep both phones close while you scan it.</p>
+              <p>If the code expires, open <strong>Pair iPhone</strong> again for a new code. Keep the code private.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/android-pairing-qr-redacted.webp">
+                <img src="images/android-pairing-qr-redacted.webp" width="672" height="1022" loading="lazy" decoding="async" alt="The Android pairing screen showing the five-minute limit. The QR code is permanently obscured.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Leave this screen open while the iPhone scans. The setup code was removed from this image.</figcaption>
+            </figure>
+          </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>3. Scan with your iPhone</h3>
+              <p>In Astra, open <strong>Settings</strong> or <strong>Link</strong> and tap <strong>Scan Pairing Code</strong>. Allow camera access if prompted. Point the iPhone camera at the code on Android.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-scan-pairing-code.webp">
+                <img src="images/iphone-scan-pairing-code.webp" width="840" height="750" loading="lazy" decoding="async" alt="Astra Settings before pairing, showing Not paired and the blue Scan Pairing Code button.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Tap Scan Pairing Code under Set up.</figcaption>
+            </figure>
+          </div>
+          <h3>4. Confirm the right phone</h3>
+          <p>If Astra or iOS lists nearby accessories, select the Android phone showing the code. Cancel if you can’t identify it. If you see <strong>Scan Again</strong>, use a fresh code from Android.</p>
+          <h3>5. Compare the numbers on both phones</h3>
+          <p>If Bluetooth shows numbers, check that they match before tapping <strong>Pair</strong> on both phones. Decline if they differ. Complete any remaining approval for the intended phone, then leave both phones nearby for the first sync.</p>
         </section>
 
         <section class="chapter" id="connection">
           <h2><span aria-hidden="true">13</span> Verify your connection <span class="platform">Both phones</span></h2>
-          <ul>
-            <li><strong>Android:</strong> In Astra, check that the iPhone is connected. If you want call audio on the iPhone, check that the <strong>Audio helper</strong> says <strong>Running</strong>.</li>
-            <li><strong>iPhone:</strong> Open <strong>Link</strong> and check for <strong>Connected</strong>. <strong>Connecting…</strong> means the link is still being established. Keep the phones close and check Bluetooth and app access if it stays there.</li>
-            <li><strong>First sync:</strong> If sync is incomplete, check Android contacts or SMS permissions and use <strong>Retry</strong> when it is offered. Pairing and data sync complete separately.</li>
-          </ul>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p><strong>Android:</strong> In Astra, check that the iPhone is connected. For call audio on the iPhone, check that the <strong>Audio helper</strong> says <strong>Running</strong>.</p>
+              <p><strong>iPhone:</strong> In Astra’s <strong>Settings</strong> or <strong>Link</strong>, look for <strong>Connected</strong> under the Android phone’s name. If it stays on <strong>Connecting…</strong>, keep the phones close and check Bluetooth and app permissions.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-connected.webp">
+                <img src="images/iphone-connected.webp" width="726" height="295" loading="lazy" decoding="async" alt="Astra Settings showing Connected beneath a redacted phone name.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Check for Connected under your phone’s name.</figcaption>
+            </figure>
+          </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>Check the first sync</h3>
+              <p>Scroll down to <strong>Last sync</strong>. Contacts and messages can take time to appear after pairing. If the first sync stops, check Android’s Contacts and SMS permissions and tap <strong>Retry</strong> if offered.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-last-sync.webp">
+                <img src="images/iphone-last-sync.webp" width="701" height="212" loading="lazy" decoding="async" alt="Last sync with its time hidden, above Sync everything again.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Last sync shows when Astra last updated your data.</figcaption>
+            </figure>
+          </div>
         </section>
 
         <section class="chapter" id="first-call">
           <h2><span aria-hidden="true">14</span> Make your first call</h2>
-          <ol>
-            <li>Check for a connected iPhone, an Android SIM with voice service, and Astra as Android’s default phone app. Check the helper and iPhone microphone access if you want audio on the iPhone.</li>
-            <li>On iPhone, use Astra’s keypad or choose a contact. Call someone who has agreed to help you check the setup. Confirm that you can hear them and they can hear you, then end the call.</li>
-            <li>Ask them to call the Android SIM number. Answer on the iPhone if the incoming call appears, and check both audio directions again. On phones where iPhone audio is unavailable, use Android for the conversation.</li>
-          </ol>
+          <div class="illustrated">
+            <div class="step-copy">
+              <ol>
+                <li>Check for a connected iPhone, an Android SIM with voice service, and Astra as Android’s default phone app. Check the helper and iPhone microphone access if you want audio on the iPhone.</li>
+                <li>On iPhone, tap <strong>Keypad</strong> in Astra. Enter the number of someone who has agreed to help and tap the green call button. You can also choose a contact.</li>
+                <li>Check that you can hear each other, then end the call.</li>
+                <li>Ask them to call the Android SIM number. Answer on the iPhone if the incoming call appears and check both audio directions again. If iPhone audio is unavailable, use Android for the conversation.</li>
+              </ol>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-keypad.webp">
+                <img src="images/iphone-keypad.webp" width="670" height="951" loading="lazy" decoding="async" alt="Astra’s number pad and green call button on iPhone.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Enter the number, then tap the green phone icon.</figcaption>
+            </figure>
+          </div>
         </section>
 
         <section class="chapter" id="messages">
           <h2><span aria-hidden="true">15</span> Messages and contacts</h2>
-          <p>Open <strong>Contacts</strong> in Astra on iPhone to check the Android contacts that have synced. In <strong>Messages</strong>, start a conversation or select an existing one, choose the recipient, and send a short SMS. Ask the recipient to reply and check that the reply appears in Astra.</p>
-          <p>If messages are missing, confirm the Android SIM can send and receive SMS, the phones are connected, and Astra has the needed Android SMS permissions. For actions like deleting messages or changing read status from iPhone, use the <a href="#default-apps">optional default messaging role</a> where available.</p>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>Check your contacts</h3>
+              <p>Tap <strong>Contacts</strong> in Astra on iPhone. Look for a contact saved on Android. If the list is empty, check Contacts access on Android and <a href="#connection">the first sync</a>.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-contacts.webp">
+                <img src="images/iphone-contacts.webp" width="750" height="212" loading="lazy" decoding="async" alt="Contacts heading and plus button in Astra on iPhone.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Open Contacts to see the Android address book.</figcaption>
+            </figure>
+          </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>Send and receive an SMS</h3>
+              <p>Open <strong>Messages</strong>. Tap the pencil icon at the top right and choose a recipient, or open an existing conversation. Send a short SMS and ask for a reply.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-messages.webp">
+                <img src="images/iphone-messages.webp" width="750" height="212" loading="lazy" decoding="async" alt="Messages heading with a pencil in a square at the top right.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Tap the pencil icon to start a message.</figcaption>
+            </figure>
+          </div>
+          <p>If messages are missing, confirm the Android SIM can send and receive SMS, the phones are connected, and Astra has Android SMS access. For actions like deleting messages or changing read status from iPhone, review the <a href="#default-apps">optional default messaging role</a>.</p>
         </section>
 
         <section class="chapter" id="sharing">
           <h2><span aria-hidden="true">16</span> Bluetooth tethering and internet sharing</h2>
-          <p>Internet sharing is optional. Astra’s normal Bluetooth pairing is for the phone connection. The current public beta notes list Bluetooth internet sharing and reconnection after leaving Bluetooth range as under investigation. Leave tethering off during initial setup and consult the <a href="../">current public release notes</a> before trying it.</p>
+          <div class="illustrated">
+            <div class="step-copy">
+              <p>Internet sharing is optional. Leave it off while you pair the phones and check calls and messages.</p>
+              <p>If your iPhone build includes these controls, look under <strong>Internet</strong> in Astra’s <strong>Settings</strong> or <strong>Link</strong>. Availability and reconnection can vary. Check the <a href="../">public release notes</a> before trying Bluetooth tethering.</p>
+            </div>
+            <figure class="shot">
+              <a href="images/iphone-internet.webp">
+                <img src="images/iphone-internet.webp" width="718" height="396" loading="lazy" decoding="async" alt="Internet controls for Mobile data, Wi-Fi hotspot and Bluetooth tethering.">
+                <span>View full-size image</span>
+              </a>
+              <figcaption>Build 82 shows Bluetooth tethering switched off.</figcaption>
+            </figure>
+          </div>
         </section>
 
         <section class="chapter" id="troubleshooting">
           <h2><span aria-hidden="true">17</span> Troubleshooting</h2>
           <details><summary>Android won’t install or update Astra</summary><p>Confirm you used the official download page and that the download finished. If Android, Play Protect or a managed-device policy blocks installation, keep protections enabled. Keep the existing app and send the exact error to <a href="#report">Astra support</a>.</p></details>
           <details><summary>The Android phone doesn’t appear, or iOS says “Cannot Add Accessory”</summary><p>Keep both phones unlocked and nearby. Check Bluetooth and Astra’s Nearby devices or Bluetooth access, then leave the Android QR screen open. Cancel if the intended phone is missing or unclear, make a fresh QR code and scan it again.</p></details>
-          <details><summary>The code expired, or pairing was interrupted</summary><p>Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from <strong>Link</strong>. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
+          <details><summary>The code expired, or pairing was interrupted</summary><p>Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from Astra’s <strong>Settings</strong> or <strong>Link</strong> tab. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
           <details><summary>One phone is connected and the other is still connecting</summary><p>Keep the phones close, return to Astra on both, check Bluetooth access and give the link time to recover. If it stays stuck, capture reports from the same attempt before changing the pairing.</p></details>
           <details><summary>The helper stopped or Wireless debugging was lost</summary><p>Unlock Android, return to trusted Wi-Fi and check whether Wireless debugging is on. Return to Astra and use <strong>Start</strong> if the helper stays stopped. Keep its saved Wireless debugging pairing unless Astra says a fresh one is needed.</p></details>
           <details><summary>Incoming calls or notifications are missing</summary><p>Check that the Android SIM receives the call, Astra holds the default phone role, both devices show a link, and notifications are allowed. Review Focus or Do Not Disturb. If it happens while locked, include that detail in the report.</p></details>
@@ -318,14 +428,11 @@
 
         <section class="chapter" id="report">
           <h2><span aria-hidden="true">18</span> Send a diagnostic report</h2>
+          <p>Repeat the issue once if it’s safe. Export both reports immediately after the same attempt.</p>
           <div class="illustrated">
             <div class="step-copy">
-              <ol>
-                <li>Repeat the issue once if it is safe to do so. Export the reports from both phones immediately after the same attempt.</li>
-                <li><strong>Android:</strong> In Astra settings, find <strong>Help → Send a problem report</strong>. Use the Android share sheet to save or share the generated report.</li>
-                <li><strong>iPhone:</strong> Open <strong>Link → Link log</strong> and tap the <strong>Share</strong> icon.</li>
-                <li>Include each phone’s model, OS version and Astra version, the steps you took, and the error you saw. If you attach a screenshot, remove private details first. Review both reports and send them privately through <a href="mailto:m.mohammad021.2@gmail.com">Astra support</a>.</li>
-              </ol>
+              <h3>On Android</h3>
+              <p>In Astra settings, find <strong>Help → Send a problem report</strong>. Use the Android share sheet to save the generated report or share it privately.</p>
             </div>
             <figure class="shot">
               <a href="images/android-send-problem-report.webp">
@@ -335,6 +442,30 @@
               <figcaption>Use Send a problem report on Android, then choose a private destination.</figcaption>
             </figure>
           </div>
+          <div class="illustrated">
+            <div class="step-copy">
+              <h3>On iPhone</h3>
+              <p>In Astra, open <strong>Settings</strong> or <strong>Link</strong>. Scroll down and tap <strong>Link log</strong>.</p>
+              <p>Tap the <strong>Share</strong> icon at the top right. Choose a private destination or save the log to send with the Android report.</p>
+            </div>
+            <div class="shot-stack">
+              <figure class="shot">
+                <a href="images/iphone-link-log.webp">
+                  <img src="images/iphone-link-log.webp" width="699" height="108" loading="lazy" decoding="async" alt="Link log row with a right-facing arrow in Astra on iPhone.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Open Link log.</figcaption>
+              </figure>
+              <figure class="shot">
+                <a href="images/iphone-share-log.webp">
+                  <img src="images/iphone-share-log.webp" width="750" height="212" loading="lazy" decoding="async" alt="Link log toolbar with the Share icon in the upper-right corner.">
+                  <span>View full-size image</span>
+                </a>
+                <figcaption>Tap the square with the upward arrow.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p>Include both phone models, OS and Astra versions, what you did and the error you saw. Remove private details from any screenshots. Review both reports and send them privately to <a href="mailto:m.mohammad021.2@gmail.com">Astra support</a>.</p>
         </section>
       </div>
     </div>
