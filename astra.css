@@ -164,10 +164,10 @@ figcaption { font-size: .94rem; margin-top: 1.2rem }
 .support p { max-width: 60ch }
 footer nav { padding-block: 2rem; justify-content: center; column-gap: 2rem }
 footer a { color: var(--soft) }
-.ios .split { gap: 2.4rem; padding-block: clamp(2.5rem, 5vw, 5rem) }
+:is(.ios, .android) .split { gap: 2.4rem; padding-block: clamp(2.5rem, 5vw, 5rem) }
 .app { margin-bottom: 1rem; box-shadow: 0 8px 20px #046cec24 }
-.ios h1 { font-size: clamp(2rem, 7.8vw, 3.7rem) }
-.ios p:not(.lead) { max-width: 52ch; margin: 1.2rem auto 0 }
+:is(.ios, .android) h1 { font-size: clamp(2rem, 7.8vw, 3.7rem) }
+:is(.ios, .android) p:not(.lead) { max-width: 52ch; margin: 1.2rem auto 0 }
 .jump { margin-top: 1.35rem }
 .qr { margin: auto; padding: 1rem 1.2rem 1.55rem; background: white; border-radius: 1.6rem; box-shadow: 0 16px 55px #0d387827 }
 .qr img { display: block; max-width: 100%; height: auto }
@@ -197,17 +197,55 @@ footer a { color: var(--soft) }
   .split { grid-template-columns: 1fr 1fr; gap: 3rem }
   .hero { background: radial-gradient(ellipse 47% 85% at 73% 60%, var(--glow), transparent), linear-gradient(120deg, var(--bg) 15%, var(--wash)) }
   .hero .split { text-align: left; padding-block: clamp(3rem, 4.3vw, 4.5rem) }
-  .hero .lead, .ios p:not(.lead) { margin-left: 0 }
+  .hero .lead, :is(.ios, .android) p:not(.lead) { margin-left: 0 }
   h1 { font-size: clamp(3rem, 5.55vw, 4.65rem) }
   .actions { justify-content: flex-start }
   .art { width: 104%; max-width: 39rem }
   .features { grid-template-columns: repeat(4, 1fr) }
-  .ios .split { grid-template-columns: 1.5fr 1fr }
-  .ios h1 { font-size: min(5.2vw, 3.7rem) }
+  :is(.ios, .android) .split { grid-template-columns: 1.5fr 1fr }
+  :is(.ios, .android) h1 { font-size: min(5.2vw, 3.7rem) }
   .jump { display: none }
   .qr { padding: 1.5rem 1.8rem 2rem }
   .qr img { width: 14rem }
 }
 @media (min-width: 54rem) and (max-width: 64rem) {
   .actions .button { font-size: .85rem; padding-inline: 1rem }
+}
+
+/* Android downloads and long-form pages */
+.android h1 span { display: block }
+.reading { max-width: 48rem; padding-block: clamp(2.6rem, 5vw, 4.5rem); overflow-wrap: anywhere }
+.reading section + section {
+  border-top: 1px solid var(--line);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+.reading h2 { font-size: clamp(1.55rem, 3vw, 2.1rem); line-height: 1.2 }
+.reading p { line-height: 1.75; font-size: 1.0625rem; margin-top: 1rem }
+.reading .button { margin-top: 1.3rem }
+.reading code { font-size: .94rem; color: var(--text) }
+.checksums { margin: 1.4rem 0 0 }
+.checksums dt { font-weight: 650 }
+.checksums dd { margin: .5rem 0 1.1rem; padding: 1rem; border-radius: .9rem; background: var(--wash); border: 1px solid var(--line); user-select: all }
+.policy > p { font-size: .94rem }
+.policy > p:first-of-type { margin-top: 2rem }
+.document .split { padding-block: clamp(2.6rem, 5vw, 4.8rem) }
+.document h1 { font-size: clamp(2.25rem, 8vw, 4rem) }
+.symbol { display: none }
+@media (min-width: 54rem) {
+  .document .split { grid-template-columns: 3fr 2fr }
+  .document h1 { font-size: min(5.3vw, 4rem) }
+  .symbol {
+    display: grid;
+    place-items: center;
+    justify-self: center;
+    width: 9rem;
+    aspect-ratio: 1;
+    background: var(--bg);
+    color: var(--link);
+    border-radius: 23%;
+    box-shadow: 0 16px 55px #0d387827;
+    transform: rotate(7deg);
+  }
+  .symbol svg { width: 59%; stroke: currentColor; fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
 }

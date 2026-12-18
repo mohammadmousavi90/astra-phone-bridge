@@ -3,51 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Install Astra on Android and iPhone, pair your phones, and check calls, messages and contacts.">
-  <title>How to Setup | Astra Phone Bridge</title>
-  <link rel="icon" href="images/astra-icon.webp" type="image/webp">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../how-to-setup/images/astra-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="../astra.css">
   <link rel="stylesheet" href="setup.css">
+  <title>How to Setup | Astra Phone Bridge</title>
+  <meta name="description" content="Install Astra on Android and iPhone, pair your phones, and check calls, messages and contacts.">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to instructions</a>
-  <header class="masthead">
-    <div class="wrap topbar">
-      <a class="brand" href="/astra-phone-bridge/android"><img src="images/astra-icon.webp" width="36" height="36" alt=""> Astra Phone Bridge</a>
-      <a class="home" href="/astra-phone-bridge/android">Downloads</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/astra-phone-bridge/home"><img src="../how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
+      <nav aria-label="Main">
+        <a href="/astra-phone-bridge/home">Home</a>
+        <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
+        <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
+        <a class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
+      </nav>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <header class="intro">
-      <h1>How to Setup</h1>
-      <p>Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
-      <div class="actions">
-        <a class="button primary" href="#before-you-start">Start setup</a>
-        <a class="button" href="#troubleshooting">Troubleshoot a connection</a>
+  <main id="main">
+    <section class="hero document">
+      <div class="wrap split">
+        <div>
+          <h1>How to <span>Setup</span></h1>
+          <p class="lead">Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
+          <div class="actions">
+            <a class="button" href="#before-you-start">Start setup <span aria-hidden="true">↓</span></a>
+            <a class="button contrast" href="#troubleshooting">Troubleshoot a connection</a>
+          </div>
+        </div>
+        <div class="symbol" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <path d="M32 16Q20 9 5 12v39q15-3 27 4 12-7 27-4V12q-15-3-27 4v39"/>
+            <path d="M13 23q6-1 12 2m-12 8q6-1 12 2m14-10q6-3 12-2m-12 12q6-3 12-2"/>
+          </svg>
+        </div>
       </div>
-    </header>
-    <div class="guide">
+    </section>
+    <div class="wrap guide">
       <nav class="contents" aria-labelledby="contents-title">
-        <h2 id="contents-title">On this page</h2>
-        <ol>
-          <li><a href="#welcome">Welcome to Astra</a></li>
-          <li><a href="#before-you-start">Before you start</a></li>
-          <li><a href="#install-android">Install on Android</a></li>
-          <li><a href="#install-iphone">Install on iPhone</a></li>
-          <li><a href="#android-permissions">Android permissions</a></li>
-          <li><a href="#default-apps">Default phone and SMS apps</a></li>
-          <li><a href="#developer-options">Developer options</a></li>
-          <li><a href="#wireless-debugging">Wireless debugging</a></li>
-          <li><a href="#audio-helper">Audio helper</a></li>
-          <li><a href="#battery-settings">Battery and background</a></li>
-          <li><a href="#prepare-iphone">Prepare your iPhone</a></li>
-          <li><a href="#pair">Pair your devices</a></li>
-          <li><a href="#connection">Verify your connection</a></li>
-          <li><a href="#first-call">Make your first call</a></li>
-          <li><a href="#messages">Messages and contacts</a></li>
-          <li><a href="#sharing">Optional internet sharing</a></li>
-          <li><a href="#troubleshooting">Troubleshooting</a></li>
-          <li><a href="#report">Send a diagnostic report</a></li>
-        </ol>
+        <details open>
+          <summary id="contents-title">On this page</summary>
+          <ol>
+            <li><a href="#welcome">Welcome to Astra</a></li>
+            <li><a href="#before-you-start">Before you start</a></li>
+            <li><a href="#install-android">Install on Android</a></li>
+            <li><a href="#install-iphone">Install on iPhone</a></li>
+            <li><a href="#android-permissions">Android permissions</a></li>
+            <li><a href="#default-apps">Default phone and SMS apps</a></li>
+            <li><a href="#developer-options">Developer options</a></li>
+            <li><a href="#wireless-debugging">Wireless debugging</a></li>
+            <li><a href="#audio-helper">Audio helper</a></li>
+            <li><a href="#battery-settings">Battery and background</a></li>
+            <li><a href="#prepare-iphone">Prepare your iPhone</a></li>
+            <li><a href="#pair">Pair your devices</a></li>
+            <li><a href="#connection">Verify your connection</a></li>
+            <li><a href="#first-call">Make your first call</a></li>
+            <li><a href="#messages">Messages and contacts</a></li>
+            <li><a href="#sharing">Optional internet sharing</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+            <li><a href="#report">Send a diagnostic report</a></li>
+          </ol>
+        </details>
       </nav>
       <div class="chapters">
         <section class="chapter" id="welcome">
@@ -469,12 +488,35 @@
         </section>
       </div>
     </div>
+    <div class="wrap return"><a href="#top">Back to top ↑</a></div>
+    <script>
+      const index = document.querySelector('.contents details');
+      const narrow = matchMedia('(max-width: 63.99rem)');
+      function adaptIndex() {
+        index.open = !narrow.matches;
+      }
+      adaptIndex();
+      narrow.addEventListener('change', adaptIndex);
+      index.addEventListener('click', event => {
+        if (narrow.matches && event.target.closest('a')) index.open = false;
+      });
+      index.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          index.open = false;
+          index.querySelector('summary').focus();
+        }
+      });
+    </script>
   </main>
-  <footer class="wrap footer">
-    <a href="/astra-phone-bridge/home">Home</a>
-    <a href="/astra-phone-bridge/android">Back to Astra downloads</a>
-    <a href="../privacy/">Privacy policy</a>
-    <a href="#top">Back to top ↑</a>
+  <footer>
+    <nav class="wrap" aria-label="Footer">
+      <a href="/astra-phone-bridge/home">Home</a>
+      <a href="/astra-phone-bridge/android">Download for Android</a>
+      <a href="/astra-phone-bridge/ios">Download for iOS</a>
+      <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
+      <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
+      <a href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
+    </nav>
   </footer>
 </body>
 </html>
