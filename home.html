@@ -1,126 +1,136 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="how-to-setup/images/astra-icon.webp" type="image/webp">
   <link rel="stylesheet" href="astra.css">
-  <title>Astra Phone Bridge | Android calls and SMS on your iPhone</title>
-  <meta name="description" content="Connect an Android phone to your iPhone over Bluetooth. Use the Android SIM for calls and SMS, and see your Android contacts in Astra.">
+  <title data-i18n="home.title">Astra Phone Bridge | Android calls and SMS on your iPhone</title>
+  <meta data-i18n-content="home.description" name="description" content="Connect an Android phone to your iPhone over Bluetooth. Use the Android SIM for calls and SMS, and see your Android contacts in Astra.">
+  <script src="language.js"></script>
+  <script defer src="fa.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="/astra-phone-bridge/home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
-      <nav aria-label="Main">
-        <a href="#how">How it works</a>
-        <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-        <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-        <a class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
+      <a class="brand" href="home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
+      <nav data-i18n-aria-label="main" aria-label="Main">
+        <a data-i18n="how" href="#how">How it works</a>
+        <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+        <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+        <a data-i18n="support" class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
       </nav>
+      <button type="button" class="language" lang="fa" dir="rtl" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="9.5"/>
+          <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+          <path d="M2.5 12h19"/>
+        </svg>
+        <span>فارسی</span>
+      </button>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="wrap split">
         <div>
-          <p class="badge">Public beta</p>
-          <h1>Android calls<br>and texts on<br><span>your iPhone.</span></h1>
-          <p class="lead">Keep your SIM in your Android phone. Astra connects it to your iPhone over Bluetooth so you can make calls, send SMS and see your contacts.</p>
+          <p data-i18n="home.beta" class="badge">Public beta</p>
+          <h1 data-i18n="home.headline">Android calls<br>and texts on<br><span>your iPhone.</span></h1>
+          <p data-i18n="home.intro" class="lead">Keep your SIM in your Android phone. Astra connects it to your iPhone over Bluetooth so you can make calls, send SMS and see your contacts.</p>
           <div class="actions">
-            <a class="button" href="/astra-phone-bridge/android">
+            <a data-i18n="download.android" class="button" href="android">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M1 18a11 11 0 0 1 22 0H1Zm6-5.8a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" fill-rule="evenodd"/>
                 <path d="m4.5 5 3 5m12-5-3 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
               </svg>Download for Android
             </a>
-            <a class="button contrast" href="/astra-phone-bridge/ios">
+            <a data-i18n="download.ios" class="button contrast" href="ios">
               <svg aria-hidden="true" viewBox="0 0 22 25" fill="currentColor">
                 <path d="M17.05 12.54c-.03-3.1 2.54-4.6 2.65-4.68a5.7 5.7 0 0 0-4.5-2.44c-1.91-.2-3.73 1.13-4.7 1.13-.96 0-2.44-1.1-4.02-1.07-2.06.03-3.97 1.19-5.03 3.03-2.15 3.73-.55 9.24 1.54 12.26 1.02 1.47 2.24 3.13 3.84 3.07 1.54-.06 2.12-1 3.98-1s2.39 1 4.02.97c1.66-.03 2.72-1.5 3.73-2.98 1.17-1.71 1.65-3.38 1.68-3.47-.04-.02-3.16-1.21-3.19-4.82ZM13.96 3.41C14.81 2.38 15.39.96 15.23 0c-1.23.05-2.72.82-3.6 1.85-.79.9-1.49 2.34-1.3 3.7 1.37.1 2.77-.7 3.63-2.14Z"/>
               </svg>Download for iOS
             </a>
           </div>
         </div>
-        <div class="art"><img src="bridge.svg" width="640" height="580" alt="An Android phone and an iPhone linked by Bluetooth"></div>
+        <div class="art"><img data-i18n-alt="home.art" src="bridge.svg" width="640" height="580" alt="An Android phone and an iPhone linked by Bluetooth"></div>
       </div>
     </section>
-    <section class="wrap features" aria-label="What you can do with Astra">
+    <section data-i18n-aria-label="home.features" class="wrap features" aria-label="What you can do with Astra">
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 2.4a15 15 0 0 0 6.1 6.1L16 14l5 2v3c0 1.3-1 2.2-2.4 2C10 20 4 14 3 5.4 2.8 4 3.7 3 5 3Z"/></svg>
-        <h2>Phone calls</h2>
-        <p>Place and answer calls in Astra using your Android number.</p>
+        <h2 data-i18n="home.calls">Phone calls</h2>
+        <p data-i18n="home.callsText">Place and answer calls in Astra using your Android number.</p>
       </div>
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5c0 5-4 8.5-9 8.5-1.3 0-2.5-.2-3.7-.7L3 21l1.5-4.8A8 8 0 0 1 3 11.5C3 6.8 7 3 12 3s9 3.8 9 8.5Z"/><path d="M8 11.5h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.4"/></svg>
-        <h2>SMS messages</h2>
-        <p>Read incoming texts and reply from your iPhone through the Android SIM.</p>
+        <h2 data-i18n="home.sms">SMS messages</h2>
+        <p data-i18n="home.smsText">Read incoming texts and reply from your iPhone through the Android SIM.</p>
       </div>
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-16c4 1 4 7 0 8m2 3q3 1 3 5"/></svg>
-        <h2>Contact sync</h2>
-        <p>Find contacts saved on Android and call them from Astra on your iPhone.</p>
+        <h2 data-i18n="home.contacts">Contact sync</h2>
+        <p data-i18n="home.contactsText">Find contacts saved on Android and call them from Astra on your iPhone.</p>
       </div>
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 11-6 5V2l6 5L6 18"/></svg>
-        <h2>Direct Bluetooth</h2>
-        <p>The phones exchange data directly over an encrypted Bluetooth connection.</p>
+        <h2 data-i18n="home.bluetooth">Direct Bluetooth</h2>
+        <p data-i18n="home.bluetoothText">The phones exchange data directly over an encrypted Bluetooth connection.</p>
       </div>
     </section>
     <section id="how" class="tint">
       <div class="wrap split">
         <div>
-          <h2>How it works</h2>
-          <p class="lead">If you carry two phones, you can keep your Android line active while using your iPhone for everyday calls and texts.</p>
+          <h2 data-i18n="how">How it works</h2>
+          <p data-i18n="home.why" class="lead">If you carry two phones, you can keep your Android line active while using your iPhone for everyday calls and texts.</p>
           <ol class="steps">
-            <li><h3>Android handles the cellular connection</h3>
-              <p>The Gateway uses your carrier for calls and SMS. Keep it powered on and within Bluetooth range.</p></li>
-            <li><h3>Pair the phones</h3>
-              <p>In Astra on Android, tap Pair iPhone. Scan the pairing code in Astra on your iPhone and confirm any matching Bluetooth prompts.</p></li>
-            <li><h3>Check the first sync</h3>
-              <p>Look for Connected in Settings or Link on your iPhone. Check Last sync to see when Astra last updated your contacts and messages.</p></li>
+            <li><h3 data-i18n="home.carrier">Android handles the cellular connection</h3>
+              <p data-i18n="home.gatewayText">The Gateway uses your carrier for calls and SMS. Keep it powered on and within Bluetooth range.</p></li>
+            <li><h3 data-i18n="home.pair">Pair the phones</h3>
+              <p data-i18n="home.pairText">In Astra on Android, tap Pair iPhone. Scan the pairing code in Astra on your iPhone and confirm any matching Bluetooth prompts.</p></li>
+            <li><h3 data-i18n="firstSync">Check the first sync</h3>
+              <p data-i18n="home.syncText">Look for Connected in Settings or Link on your iPhone. Check Last sync to see when Astra last updated your contacts and messages.</p></li>
           </ol>
         </div>
         <figure class="example">
-          <img src="how-to-setup/images/iphone-connected.webp" loading="lazy" width="726" height="295" alt="Astra Settings on iPhone showing Connected below the hidden Android device name">
-          <figcaption>Connection status in Astra on iPhone</figcaption>
+          <img data-i18n-alt="home.connectedAlt" src="how-to-setup/images/iphone-connected.webp" loading="lazy" width="726" height="295" alt="Astra Settings on iPhone showing Connected below the hidden Android device name">
+          <figcaption data-i18n="home.connected">Connection status in Astra on iPhone</figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap start">
-      <h2>Getting started</h2>
-      <p class="lead">Install Astra on both phones. You’ll need internet access for installation and Bluetooth on both devices.</p>
+      <h2 data-i18n="home.start">Getting started</h2>
+      <p data-i18n="home.startText" class="lead">Install Astra on both phones. You’ll need internet access for installation and Bluetooth on both devices.</p>
       <div class="requirements">
         <div>
-          <h3>Android Gateway</h3>
-          <p>Use Android 8 or later with an active SIM for voice and SMS. Set Astra as the default phone app for calls. Grant access to contacts and SMS to sync them.</p>
-          <p>For call audio on iPhone, you need a compatible Android phone and the Audio helper. Standard setup uses Android 11 or later and trusted Wi-Fi for Wireless debugging.</p>
+          <h3 data-i18n="home.android">Android Gateway</h3>
+          <p data-i18n="home.requireAndroid">Use Android 8 or later with an active SIM for voice and SMS. Set Astra as the default phone app for calls. Grant access to contacts and SMS to sync them.</p>
+          <p data-i18n="home.requireAudio">For call audio on iPhone, you need a compatible Android phone and the Audio helper. Standard setup uses Android 11 or later and trusted Wi-Fi for Wireless debugging.</p>
         </div>
         <div>
-          <h3>iPhone</h3>
-          <p>Astra targets iOS 16 or later. Check TestFlight for beta compatibility. Apple’s accessory setup flow requires iOS 18 or later.</p>
-          <p>Allow camera access to scan the pairing code and microphone access for calls. Full SMS management requires Astra as the default messaging app on Android.</p>
+          <h3 data-i18n="iphone">iPhone</h3>
+          <p data-i18n="home.requireIos">Astra targets iOS 16 or later. Check TestFlight for beta compatibility. Apple’s accessory setup flow requires iOS 18 or later.</p>
+          <p data-i18n="home.requirePermissions">Allow camera access to scan the pairing code and microphone access for calls. Full SMS management requires Astra as the default messaging app on Android.</p>
         </div>
       </div>
-      <a class="button" href="/astra-phone-bridge/how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
+      <a data-i18n="guide" class="button" href="how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
     </section>
     <section class="tint">
       <div class="wrap support">
-        <div><h2>Need help?</h2>
-          <p>Start with <a href="/astra-phone-bridge/how-to-setup/#troubleshooting">troubleshooting</a> or email us with both phone models and OS versions. Keep messages and pairing codes private.</p></div>
-        <a class="button contrast" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
+        <div><h2 data-i18n="home.help">Need help?</h2>
+          <p data-i18n="home.helpText">Start with <a href="how-to-setup/#troubleshooting">troubleshooting</a> or email us with both phone models and OS versions. Keep messages and pairing codes private.</p></div>
+        <a data-i18n="support" class="button contrast" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
   <footer>
-    <nav class="wrap" aria-label="Footer">
-      <a href="/astra-phone-bridge/home">Home</a>
-      <a href="/astra-phone-bridge/android">Download for Android</a>
-      <a href="/astra-phone-bridge/ios">Download for iOS</a>
-      <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-      <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-      <a href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
+    <nav data-i18n-aria-label="footer" class="wrap" aria-label="Footer">
+      <a data-i18n="home" href="home">Home</a>
+      <a data-i18n="download.android" href="android">Download for Android</a>
+      <a data-i18n="download.ios" href="ios">Download for iOS</a>
+      <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+      <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+      <a data-i18n="support" href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
     </nav>
   </footer>
 </body>

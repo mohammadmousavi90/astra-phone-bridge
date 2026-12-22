@@ -57,8 +57,8 @@ nav { gap: .2rem 1.15rem; font-weight: 550; font-size: .88rem }
 nav a { padding-block: .48rem }
 nav a:hover { color: var(--link); text-decoration: underline }
 .contact { color: var(--link) }
-.contact span { margin-left: .18em }
-.external { display: inline-block; transform: rotate(-45deg) }
+.contact span { margin-inline: .18em .35em }
+.external { display: inline-block; line-height: 1; transform: rotate(-45deg) }
 .hero {
   background: radial-gradient(ellipse 75% 35% at 50% 80%, var(--glow), transparent),
               linear-gradient(var(--bg), var(--wash));
@@ -159,7 +159,7 @@ nav a:hover { color: var(--link); text-decoration: underline }
 figcaption { font-size: .94rem; margin-top: 1.2rem }
 .start, .install { text-align: center; max-width: 58rem }
 .start .lead { max-width: 56ch }
-.requirements { text-align: left; padding-block: 2.1rem }
+.requirements { text-align: start; padding-block: 2.1rem }
 .support { justify-content: space-between; gap: 1.5rem }
 .support p { max-width: 60ch }
 footer nav { padding-block: 2rem; justify-content: center; column-gap: 2rem }
@@ -172,7 +172,7 @@ footer a { color: var(--soft) }
 .qr { margin: auto; padding: 1rem 1.2rem 1.55rem; background: white; border-radius: 1.6rem; box-shadow: 0 16px 55px #0d387827 }
 .qr img { display: block; max-width: 100%; height: auto }
 .qr figcaption { color: #273853; font-weight: 550; margin-top: .2rem; text-align: center }
-.install .steps { text-align: left }
+.install .steps { text-align: start }
 .install li { gap: .9rem 1rem }
 .install li + li { border-top: 1px solid var(--line); padding-top: 1.6rem }
 .install .button { grid-column: 2; justify-self: start; min-width: min(100%, 12rem) }
@@ -196,8 +196,8 @@ footer a { color: var(--soft) }
   .contact { background: var(--pale); padding-inline: 1.05rem; border-radius: 3rem }
   .split { grid-template-columns: 1fr 1fr; gap: 3rem }
   .hero { background: radial-gradient(ellipse 47% 85% at 73% 60%, var(--glow), transparent), linear-gradient(120deg, var(--bg) 15%, var(--wash)) }
-  .hero .split { text-align: left; padding-block: clamp(3rem, 4.3vw, 4.5rem) }
-  .hero .lead, :is(.ios, .android) p:not(.lead) { margin-left: 0 }
+  .hero .split { text-align: start; padding-block: clamp(3rem, 4.3vw, 4.5rem) }
+  .hero .lead, :is(.ios, .android) p:not(.lead) { margin-inline-start: 0 }
   h1 { font-size: clamp(3rem, 5.55vw, 4.65rem) }
   .actions { justify-content: flex-start }
   .art { width: 104%; max-width: 39rem }
@@ -249,3 +249,65 @@ footer a { color: var(--soft) }
   }
   .symbol svg { width: 59%; stroke: currentColor; fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
 }
+
+/* The selector uses the target language's typeface on both pages. */
+@font-face {
+  font-family: Vazirmatn;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fonts/Vazirmatn.woff2") format("woff2");
+}
+.translating body { visibility: hidden }
+.language:not([hidden]) {
+  display: inline-flex;
+  gap: .38rem;
+  align-items: center;
+  justify-content: center;
+  font: 600 .9rem/1.35 system-ui, sans-serif;
+  color: var(--link);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  padding: .5rem .85rem;
+  min-height: 2.75rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.language svg { width: 1.15rem; height: 1.15rem }
+.language:hover { background: var(--pale) }
+.language:focus-visible { outline: 3px solid var(--link); outline-offset: 3px }
+.bar nav { margin-inline-start: auto }
+@media (max-width: 59rem) {
+  .bar { justify-content: space-between; column-gap: .3rem }
+  .bar nav { order: 1; width: 100%; justify-content: center }
+}
+@media (max-width: 25rem) {
+  .brand { font-size: .98rem; gap: .4rem }
+  .brand img { width: 2rem; height: 2rem }
+  .language:not([hidden]) { padding-inline: .55rem; gap: .28rem; font-size: .82rem }
+}
+:lang(fa) body, .language:lang(fa):not([hidden]) {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+}
+html[dir="rtl"] body { line-height: 1.95 }
+[dir="rtl"] :is(h1, h2, h3, .brand, .button, .guide summary) { letter-spacing: normal }
+[dir="rtl"] :is(h1, h2, h3, .features h2, .chapter h2, .reading h2) { line-height: 1.5 }
+[dir="rtl"] :is(.lead, .reading p, .chapter, .shot figcaption) { line-height: 1.95 }
+[dir="rtl"] :is(.button, .contents a, figcaption) { line-height: 1.7 }
+[dir="rtl"] .brand { font-family: system-ui, sans-serif; letter-spacing: -.035em }
+[dir="rtl"] .external { transform: scaleX(-1) rotate(-45deg) }
+[dir="rtl"] .button span[aria-hidden] { direction: ltr }
+[dir="rtl"] .button span[aria-hidden]:not(.external) { transform: scaleX(-1) }
+[dir="rtl"] :is(code, .checksums dd, [dir="ltr"]) { direction: ltr; unicode-bidi: isolate }
+[dir="rtl"] .checksums dd { text-align: left }
+[dir="rtl"] .qr figcaption { font-size: .9rem }
+[dir="rtl"] .steps li::before { content: counter(step, persian) }
+@media (min-width: 54rem) {
+  [dir="rtl"] .hero { background: radial-gradient(ellipse 47% 85% at 27% 60%, var(--glow), transparent), linear-gradient(240deg, var(--bg) 15%, var(--wash)) }
+  [dir="rtl"] .hero:not(.document, .ios, .android) h1 { font-size: clamp(2.4rem, 4.65vw, 4rem); line-height: 1.38 }
+}
+@media (max-width: 22rem) {
+  .bar .brand { font-size: .88rem; gap: .3rem }
+  .bar .brand img { width: 1.8rem; height: 1.8rem }
+}
+.chapter .short-label { white-space: nowrap }

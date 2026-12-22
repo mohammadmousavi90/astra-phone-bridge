@@ -1,25 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="how-to-setup/images/astra-icon.webp" type="image/webp">
   <link rel="stylesheet" href="astra.css">
-  <title>Download for Android | Astra Phone Bridge</title>
-  <meta name="description" content="Download the Astra Android Gateway beta, read the release notes and verify your APK and relinking kit.">
+  <title data-i18n="android.title">Download for Android | Astra Phone Bridge</title>
+  <meta data-i18n-content="android.description" name="description" content="Download the Astra Android Gateway beta, read the release notes and verify your APK and relinking kit.">
+  <script src="language.js"></script>
+  <script defer src="fa.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="/astra-phone-bridge/home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
-      <nav aria-label="Main">
-        <a href="/astra-phone-bridge/home">Home</a>
-        <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-        <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-        <a class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
+      <a class="brand" href="home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
+      <nav data-i18n-aria-label="main" aria-label="Main">
+        <a data-i18n="home" href="home">Home</a>
+        <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+        <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+        <a data-i18n="support" class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
       </nav>
+      <button type="button" class="language" lang="fa" dir="rtl" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="9.5"/>
+          <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+          <path d="M2.5 12h19"/>
+        </svg>
+        <span>فارسی</span>
+      </button>
     </div>
   </header>
   <main id="main">
@@ -28,62 +38,62 @@
       <div class="wrap split">
         <div>
           <img class="app" src="how-to-setup/images/astra-icon.webp" width="82" height="82" alt="">
-          <h1>Astra <span>Android Gateway</span></h1>
-          <p class="lead">Use your Android phone’s SIM for calls and SMS on your iPhone. Install the Gateway on Android, then follow the guide for both phones.</p>
-          <p><strong>Astra Android 1.0.2 (65)</strong> · External Test Release · Beta</p>
+          <h1 data-i18n="android.headline">Astra <span>Android Gateway</span></h1>
+          <p data-i18n="android.intro" class="lead">Use your Android phone’s SIM for calls and SMS on your iPhone. Install the Gateway on Android, then follow the guide for both phones.</p>
+          <p data-i18n="android.beta"><strong>Astra Android 1.0.2 (65)</strong> · External Test Release · Beta</p>
           <div class="actions">
-            <a class="button" href="Astra-1.0.2-Android-build65.apk" download aria-label="Download APK for Astra Android 1.0.2 (65)">
+            <a data-i18n-aria-label="android.apkLabel" data-i18n="android.apk" class="button" href="Astra-1.0.2-Android-build65.apk" download aria-label="Download APK for Astra Android 1.0.2 (65)">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
               </svg>Download APK
             </a>
-            <a class="button contrast" href="how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
+            <a data-i18n="guide" class="button contrast" href="how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <figure class="qr">
-          <img src="download-page-qr.svg" width="184" height="184" alt="QR code for the Astra Android Gateway download page">
-          <figcaption>Scan to open this page<br>on your Android phone</figcaption>
+          <img data-i18n-alt="android.qrAlt" src="download-page-qr.svg" width="184" height="184" alt="QR code for the Astra Android Gateway download page">
+          <figcaption data-i18n="android.qr">Scan to open this page<br>on your Android phone</figcaption>
         </figure>
       </div>
     </section>
     <div class="wrap reading">
       <section>
-        <h2>Release notes</h2>
-        <p>The Mobile data switch in Astra on iPhone now reads and confirms changes using the Android phone’s data SIM. This beta also improves Bluetooth stability and recovery after app restarts, especially on Android 12 and earlier.</p>
-        <p>We fixed a setup freeze on Android 8 and 9 and a call volume crash on Android 8. Calls have improved microphone privacy and clearer feedback when your voice cannot reach the other caller.</p>
-        <p>Automatic call audio on some MediaTek phones is experimental and awaits real-device validation. Test with a consenting caller in a private place. The other caller may hear sounds near the Android phone or hear silence. Bluetooth internet sharing and reconnection after leaving range are still under investigation.</p>
-        <p><strong>Updating?</strong> Install the APK over your existing Gateway to keep your pairing. Open Astra on both phones and check that they reconnect.</p>
+        <h2 data-i18n="android.notes">Release notes</h2>
+        <p data-i18n="android.data">The Mobile data switch in Astra on iPhone now reads and confirms changes using the Android phone’s data SIM. This beta also improves Bluetooth stability and recovery after app restarts, especially on Android 12 and earlier.</p>
+        <p data-i18n="android.fixes">We fixed a setup freeze on Android 8 and 9 and a call volume crash on Android 8. Calls have improved microphone privacy and clearer feedback when your voice cannot reach the other caller.</p>
+        <p data-i18n="android.caution">Automatic call audio on some MediaTek phones is experimental and awaits real-device validation. Test with a consenting caller in a private place. The other caller may hear sounds near the Android phone or hear silence. Bluetooth internet sharing and reconnection after leaving range are still under investigation.</p>
+        <p data-i18n="android.update"><strong>Updating?</strong> Install the APK over your existing Gateway to keep your pairing. Open Astra on both phones and check that they reconnect.</p>
       </section>
       <section>
-        <h2>Licenses and relinking tools</h2>
-        <p>The build 65 ZIP includes licenses, SPAKE2 sources and relinking tools.</p>
-        <a class="button contrast" href="Astra-1.0.2-Android-build65-Relinking.zip" download aria-label="Download relinking ZIP for Astra Android 1.0.2 (65)">Download relinking ZIP <span aria-hidden="true">↓</span></a>
+        <h2 data-i18n="android.licenses">Licenses and relinking tools</h2>
+        <p data-i18n="android.zipText">The build 65 ZIP includes licenses, SPAKE2 sources and relinking tools.</p>
+        <a data-i18n-aria-label="android.zipLabel" data-i18n="android.zip" class="button contrast" href="Astra-1.0.2-Android-build65-Relinking.zip" download aria-label="Download relinking ZIP for Astra Android 1.0.2 (65)">Download relinking ZIP <span aria-hidden="true">↓</span></a>
       </section>
       <section>
-        <h2>Verify your downloads</h2>
-        <p>Package <code>com.astra.phone</code></p>
+        <h2 data-i18n="android.verify">Verify your downloads</h2>
+        <p data-i18n="android.package">Package <code>com.astra.phone</code></p>
         <dl class="checksums">
-          <dt>APK SHA-256</dt>
+          <dt data-i18n="android.apkHash">APK SHA-256</dt>
           <dd><code>91ce7da2c5eb1f2f9bd172c45988e628a8c8628617bacdbd1de99bca12232229</code></dd>
-          <dt>Relinking ZIP SHA-256</dt>
+          <dt data-i18n="android.zipHash">Relinking ZIP SHA-256</dt>
           <dd><code>cdbb2b76aadb038e667e4e78da3c1c5f6db17928be8634753f016cfec84720b0</code></dd>
         </dl>
       </section>
       <section>
-        <h2>Set up your iPhone</h2>
-        <p>The iPhone client is listed in TestFlight as <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge</a>. Cellular calling uses the SIM in a separate Android phone. TestFlight installs the iPhone client only.</p>
-        <a class="button" href="/astra-phone-bridge/ios">Download for iOS <span aria-hidden="true">→</span></a>
+        <h2 data-i18n="android.iphone">Set up your iPhone</h2>
+        <p data-i18n="android.testflight">The iPhone client is listed in TestFlight as <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge</a>. Cellular calling uses the SIM in a separate Android phone. TestFlight installs the iPhone client only.</p>
+        <a data-i18n="download.ios" class="button" href="ios">Download for iOS <span aria-hidden="true">→</span></a>
       </section>
     </div>
   </main>
   <footer>
-    <nav class="wrap" aria-label="Footer">
-      <a href="/astra-phone-bridge/home">Home</a>
-      <a href="/astra-phone-bridge/android">Download for Android</a>
-      <a href="/astra-phone-bridge/ios">Download for iOS</a>
-      <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-      <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-      <a href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
+    <nav data-i18n-aria-label="footer" class="wrap" aria-label="Footer">
+      <a data-i18n="home" href="home">Home</a>
+      <a data-i18n="download.android" href="android">Download for Android</a>
+      <a data-i18n="download.ios" href="ios">Download for iOS</a>
+      <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+      <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+      <a data-i18n="support" href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
     </nav>
   </footer>
 </body>

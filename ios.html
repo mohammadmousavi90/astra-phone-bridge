@@ -1,25 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="how-to-setup/images/astra-icon.webp" type="image/webp">
   <link rel="stylesheet" href="astra.css">
-  <title>Download for iOS | Astra Phone Bridge</title>
-  <meta name="description" content="Install the Astra Phone Bridge beta on your iPhone with Apple TestFlight. An Android phone running Astra Gateway is required.">
+  <title data-i18n="ios.title">Download for iOS | Astra Phone Bridge</title>
+  <meta data-i18n-content="ios.description" name="description" content="Install the Astra Phone Bridge beta on your iPhone with Apple TestFlight. An Android phone running Astra Gateway is required.">
+  <script src="language.js"></script>
+  <script defer src="fa.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="/astra-phone-bridge/home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
-      <nav aria-label="Main">
-        <a href="/astra-phone-bridge/home">Home</a>
-        <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-        <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-        <a class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
+      <a class="brand" href="home"><img src="how-to-setup/images/astra-icon.webp" width="38" height="38" alt="">Astra Phone Bridge</a>
+      <nav data-i18n-aria-label="main" aria-label="Main">
+        <a data-i18n="home" href="home">Home</a>
+        <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+        <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+        <a data-i18n="support" class="contact" href="mailto:m.mohammad021.2@gmail.com">Contact Support <span class="external" aria-hidden="true">→</span></a>
       </nav>
+      <button type="button" class="language" lang="fa" dir="rtl" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="9.5"/>
+          <ellipse cx="12" cy="12" rx="4.3" ry="9.5"/>
+          <path d="M2.5 12h19"/>
+        </svg>
+        <span>فارسی</span>
+      </button>
     </div>
   </header>
   <main id="main">
@@ -27,46 +37,46 @@
       <div class="wrap split">
         <div>
           <img class="app" src="how-to-setup/images/astra-icon.webp" width="82" height="82" alt="">
-          <h1>Astra Phone Bridge<br><span>for iPhone</span></h1>
-          <p class="lead">Make calls, send SMS and view your Android contacts on your iPhone. The iOS beta is available through Apple TestFlight.</p>
-          <p><strong>Android Gateway required.</strong> Keep your Android phone nearby with its active SIM and <a href="/astra-phone-bridge/android">Astra Gateway installed</a>.</p>
-          <a class="button jump" href="#install">Installation steps <span aria-hidden="true">↓</span></a>
+          <h1 data-i18n="ios.headline">Astra Phone Bridge<br><span>for iPhone</span></h1>
+          <p data-i18n="ios.intro" class="lead">Make calls, send SMS and view your Android contacts on your iPhone. The iOS beta is available through Apple TestFlight.</p>
+          <p data-i18n="ios.required"><strong>Android Gateway required.</strong> Keep your Android phone nearby with its active SIM and <a href="android">Astra Gateway installed</a>.</p>
+          <a data-i18n="ios.steps" class="button jump" href="#install">Installation steps <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="qr">
-          <img src="ios-page-qr.svg" width="184" height="184" alt="QR code for the Astra iOS download page">
-          <figcaption>Scan to open this page<br>on your iPhone</figcaption>
+          <img data-i18n-alt="ios.qrAlt" src="ios-page-qr.svg" width="184" height="184" alt="QR code for the Astra iOS download page">
+          <figcaption data-i18n="ios.qr">Scan to open this page<br>on your iPhone</figcaption>
         </figure>
       </div>
     </section>
     <section id="install" class="wrap install">
-      <h2>Install the iOS beta</h2>
+      <h2 data-i18n="ios.install">Install the iOS beta</h2>
       <ol class="steps">
         <li>
-          <div><h3>Get TestFlight</h3>
-            <p>On your iPhone, install Apple’s TestFlight from the App Store. Return here when it’s ready.</p></div>
-          <a class="button" href="https://apps.apple.com/app/testflight/id899247664">Install TestFlight <span class="external" aria-hidden="true">→</span></a>
+          <div><h3 data-i18n="ios.get">Get TestFlight</h3>
+            <p data-i18n="ios.getText">On your iPhone, install Apple’s TestFlight from the App Store. Return here when it’s ready.</p></div>
+          <a data-i18n="ios.installButton" class="button" href="https://apps.apple.com/app/testflight/id899247664">Install TestFlight <span class="external" aria-hidden="true">→</span></a>
         </li>
         <li>
-          <div><h3>Join Astra Phone Bridge</h3>
-            <p>Open the beta invitation on your iPhone. In TestFlight, tap Accept if prompted, then Install. Use TestFlight for future updates.</p></div>
-          <a class="button" href="https://testflight.apple.com/join/RANrTyQZ">Join Astra Beta <span class="external" aria-hidden="true">→</span></a>
+          <div><h3 data-i18n="ios.join">Join Astra Phone Bridge</h3>
+            <p data-i18n="ios.joinText">Open the beta invitation on your iPhone. In TestFlight, tap Accept if prompted, then Install. Use TestFlight for future updates.</p></div>
+          <a data-i18n="ios.joinButton" class="button" href="https://testflight.apple.com/join/RANrTyQZ">Join Astra Beta <span class="external" aria-hidden="true">→</span></a>
         </li>
         <li>
-          <div><h3>Pair your phones</h3>
-            <p>Turn on Bluetooth on both phones. Follow the setup guide to prepare the Android Gateway, then use Astra on your iPhone to scan the pairing code shown on Android.</p></div>
-          <a class="button contrast" href="/astra-phone-bridge/how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
+          <div><h3 data-i18n="ios.pair">Pair your phones</h3>
+            <p data-i18n="ios.pairText">Turn on Bluetooth on both phones. Follow the setup guide to prepare the Android Gateway, then use Astra on your iPhone to scan the pairing code shown on Android.</p></div>
+          <a data-i18n="guide" class="button contrast" href="how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
         </li>
       </ol>
     </section>
   </main>
   <footer>
-    <nav class="wrap" aria-label="Footer">
-      <a href="/astra-phone-bridge/home">Home</a>
-      <a href="/astra-phone-bridge/android">Download for Android</a>
-      <a href="/astra-phone-bridge/ios">Download for iOS</a>
-      <a href="/astra-phone-bridge/how-to-setup/">How to Setup</a>
-      <a href="/astra-phone-bridge/privacy/">Privacy Policy</a>
-      <a href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
+    <nav data-i18n-aria-label="footer" class="wrap" aria-label="Footer">
+      <a data-i18n="home" href="home">Home</a>
+      <a data-i18n="download.android" href="android">Download for Android</a>
+      <a data-i18n="download.ios" href="ios">Download for iOS</a>
+      <a data-i18n="guide" href="how-to-setup/">How to Setup</a>
+      <a data-i18n="privacy" href="privacy/">Privacy Policy</a>
+      <a data-i18n="support" href="mailto:m.mohammad021.2@gmail.com">Contact Support</a>
     </nav>
   </footer>
 </body>
