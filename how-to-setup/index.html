@@ -39,6 +39,7 @@
         <div>
           <h1 data-i18n="guide.headline">How to <span>Setup</span></h1>
           <p data-i18n="guide.intro" class="lead">Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
+          <p data-i18n="transition.pair"><strong>Keep Android build 74 with iOS build 86.</strong> Android build 76 and iOS build 89 require each other. Wait until both updates are offered before installing either one.</p>
           <div class="actions">
             <a data-i18n="guide.start" class="button" href="#before-you-start">Start setup <span aria-hidden="true">↓</span></a>
             <a data-i18n="guide.fix" class="button contrast" href="#troubleshooting">Troubleshoot a connection</a>
@@ -112,7 +113,7 @@
             <li data-i18n="guide.invite">On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
             <li data-i18n="guide.iosUpdate">Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. Find your version at the bottom of Astra’s <strong>Settings</strong> tab. Some builds call this tab <strong>Link</strong>.</li>
           </ol>
-          <p data-i18n="guide.otherBeta" class="notice"><strong>Using a different beta?</strong> TestFlight supplies the build available to you. Follow the prompts on your phone if the pairing screens appear in a different order.</p>
+          <p data-i18n="guide.otherBeta" class="notice"><strong>Check both build numbers.</strong> If TestFlight offers build 86, use Android 74. If one phone has already updated, wait for the matching update on the other phone. Keep both apps, their data and your pairing in place.</p>
         </section>
 
         <section class="chapter" id="android-permissions">
@@ -446,6 +447,7 @@
 
         <section class="chapter" id="troubleshooting">
           <h2 data-i18n="help.title"><span aria-hidden="true">17</span> Troubleshooting</h2>
+          <details><summary data-i18n="help.versions">Astra asks me to update both apps</summary><p data-i18n="help.versionsText">Android 74 works with iOS 86. The next pair, Android 76 and iOS 89, uses a different connection protocol. Pairing again cannot fix a mismatch. When both updates are offered, install them over your existing copies.</p></details>
           <details><summary data-i18n="help.install">Android won’t install or update Astra</summary><p data-i18n="help.installText">Confirm you used the official download page and that the download finished. If Android, Play Protect or a managed-device policy blocks installation, keep protections enabled. Keep the existing app and send the exact error to <a href="#report">Astra support</a>.</p></details>
           <details><summary data-i18n="help.accessory">The Android phone doesn’t appear, or iOS says “Cannot Add Accessory”</summary><p data-i18n="help.accessoryText">Keep both phones unlocked and nearby. Check Bluetooth and Astra’s Nearby devices or Bluetooth access, then leave the Android QR screen open. Cancel if the intended phone is missing or unclear, make a fresh QR code and scan it again.</p></details>
           <details><summary data-i18n="help.expired">The code expired, or pairing was interrupted</summary><p data-i18n="help.expiredText">Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from Astra’s <strong>Settings</strong> or <strong>Link</strong> tab. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
