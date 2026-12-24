@@ -39,7 +39,7 @@
         <div>
           <h1 data-i18n="guide.headline">How to <span>Setup</span></h1>
           <p data-i18n="guide.intro" class="lead">Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
-          <p data-i18n="transition.pair"><strong>Keep Android build 74 with iOS build 86.</strong> Android build 76 and iOS build 89 require each other. Wait until both updates are offered before installing either one.</p>
+          <p data-i18n="guide.compatibility"><strong>Use Android 1.0.2 (76) with iOS 1.0.1 (89).</strong> Update both together. Mixing these builds with earlier versions prevents the phones from connecting.</p>
           <div class="actions">
             <a data-i18n="guide.start" class="button" href="#before-you-start">Start setup <span aria-hidden="true">↓</span></a>
             <a data-i18n="guide.fix" class="button contrast" href="#troubleshooting">Troubleshoot a connection</a>
@@ -72,7 +72,7 @@
             <li><a data-i18n="pair.title" href="#pair">Pair your devices</a></li>
             <li><a data-i18n="connection.title" href="#connection">Verify your connection</a></li>
             <li><a data-i18n="call.title" href="#first-call">Make your first call</a></li>
-            <li><a data-i18n="messages.title" href="#messages">Messages and contacts</a></li>
+            <li><a data-i18n="messages.title" href="#messages">Messages, contacts and blocking</a></li>
             <li><a data-i18n="guide.sharingShort" href="#sharing">Optional internet sharing</a></li>
             <li><a data-i18n="help.title" href="#troubleshooting">Troubleshooting</a></li>
             <li><a data-i18n="report.title" href="#report">Send a diagnostic report</a></li>
@@ -82,12 +82,13 @@
       <div class="chapters">
         <section class="chapter" id="welcome">
           <h2 data-i18n="guide.welcome"><span aria-hidden="true">01</span> Welcome to Astra</h2>
-          <p data-i18n="guide.overview">Your Android phone is the <strong>Gateway</strong>. It holds the SIM and handles carrier calls and SMS. The Astra iPhone app uses a Bluetooth connection to that phone. After setup, you can control calls, use supported SMS features, and see contacts shared by the Gateway. Call audio on the iPhone depends on the Android phone and the Audio helper.</p>
+          <p data-i18n="guide.overview">Your Android phone is the <strong>Gateway</strong>. It holds the SIM and handles carrier calls and SMS. The iPhone app uses Bluetooth to connect to it. Each phone uses its own contacts. Call audio on iPhone depends on the Android phone and the Audio helper.</p>
           <p data-i18n="guide.order">Install Astra on both phones, complete Android setup, link the phones, then try a call and a message.</p>
         </section>
 
         <section class="chapter" id="before-you-start">
           <h2 data-i18n="guide.before"><span aria-hidden="true">02</span> Before you start</h2>
+          <p data-i18n="guide.existing" class="notice warning"><strong>Already using Astra?</strong> Check that TestFlight offers build 89, then update both apps in place. Keep your pairing and data. Open both apps and <a href="#connection">check the connection</a>. If the phones are already paired, skip the pairing steps.</p>
           <ul>
             <li data-i18n="guide.android"><strong>Android phone:</strong> The Gateway package requires Android 8 or later. The standard Wireless debugging audio setup below requires Android 11 or later. Audio support also depends on the phone’s software.</li>
             <li data-i18n="guide.iphone"><strong>iPhone:</strong> The reviewed Astra builds target iOS 16 or later. Check TestFlight eligibility for the beta offered to you. The Apple accessory setup flow requires iOS 18 or later. The prompts and order can vary with the installed beta and iOS version.</li>
@@ -113,7 +114,7 @@
             <li data-i18n="guide.invite">On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
             <li data-i18n="guide.iosUpdate">Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. Find your version at the bottom of Astra’s <strong>Settings</strong> tab. Some builds call this tab <strong>Link</strong>.</li>
           </ol>
-          <p data-i18n="guide.otherBeta" class="notice"><strong>Check both build numbers.</strong> If TestFlight offers build 86, use Android 74. If one phone has already updated, wait for the matching update on the other phone. Keep both apps, their data and your pairing in place.</p>
+          <p data-i18n="guide.otherBeta" class="notice"><strong>Older build in TestFlight?</strong> Keep Android 74 with iOS 86 until both updates are available to you. If one app has already updated, install the matching update on the other phone as soon as it is offered.</p>
         </section>
 
         <section class="chapter" id="android-permissions">
@@ -124,7 +125,7 @@
               <dl class="permissions">
               <dt data-i18n="permissions.nearby">Nearby devices</dt><dd data-i18n="permissions.nearbyText">Lets Astra find, be found by, and connect to the iPhone over Bluetooth on Android 12 and later. Pairing needs this access.</dd>
               <dt data-i18n="permissions.alerts">Notifications</dt><dd data-i18n="permissions.alertsText">Shows connection status and setup actions. Allow notifications on Android 13 and later if you will enter a Wireless debugging code through Astra’s notification.</dd>
-              <dt data-i18n="permissions.contacts">Contacts</dt><dd data-i18n="permissions.contactsText">Lets Astra show and sync the Android contact list. Without it, contact names and the address book may be unavailable in Astra.</dd>
+              <dt data-i18n="permissions.contacts">Contacts</dt><dd data-i18n="permissions.contactsText">Optional. Lets Astra use your Android contacts on this phone. Grant only the access you want for viewing or editing them. The iPhone uses its own contacts.</dd>
               <dt data-i18n="permissions.phone">Phone and call logs</dt><dd data-i18n="permissions.phoneText">Support call control, SIM information and call history. Turning off access can limit call controls or the details the iPhone receives.</dd>
               <dt data-i18n="permissions.sms">SMS</dt><dd data-i18n="permissions.smsText">Supports reading, receiving and sending carrier messages within the access Android grants. Without it, the corresponding SMS features are restricted.</dd>
               </dl>
@@ -213,6 +214,7 @@
                 <li data-i18n="debug.check">Return to Astra and look for the <strong>Audio helper</strong> to show <strong>Running</strong>. If the code expires or the pairing screen closes, open it again for a new code.</li>
               </ol>
               <p data-i18n="debug.renew">Android may forget the helper’s authorization after seven days. If Astra asks for authorization again, repeat step 4 in Astra on Android with a fresh Wireless debugging code. Keep the Bluetooth pairing with your iPhone.</p>
+              <p data-i18n="debug.timeout">The optional <strong>Prevent authorization expiry</strong> item opens Developer options. Android’s debugging authorization timeout applies to every authorized computer and app. You can leave the setting as it is and renew Astra’s authorization if needed.</p>
               <p data-i18n="debug.warning" class="notice warning"><strong>Keep the code private.</strong> Enter it only in Astra on the same Android phone. Leave unrelated devices unpaired and keep debugging off when you no longer need it. Switching it off can stop the Audio helper.</p>
             </div>
             <div class="shot-stack">
@@ -277,6 +279,7 @@
               <p data-i18n="prepare.open">Turn on Bluetooth and open Astra. If you see <strong>Not paired</strong>, you’re ready to start. Tap <strong>Settings</strong> at the bottom right to find <strong>Set up</strong>.</p>
               <p data-i18n="prepare.alerts">When Astra asks to send notifications, tap <strong>Allow</strong> if you want alerts on this iPhone.</p>
               <p data-i18n="prepare.access">Allow Bluetooth when asked so Astra can reach the Android phone. The camera reads the QR code during pairing. The microphone carries your voice during calls.</p>
+              <p data-i18n="prepare.contacts">Contact access is optional. Open Contacts in Astra to allow access. You can choose selected contacts on a supported iPhone. Without access, you can still pair, call or text by number, sync messages and call history, and manage blocked numbers manually.</p>
               <p data-i18n="prepare.review">To review permissions later, open the iPhone’s <strong>Settings → Apps → Astra</strong>. On older iOS versions, look for Astra in the main Settings list.</p>
             </div>
             <div class="shot-stack">
@@ -364,7 +367,7 @@
           <div class="illustrated">
             <div class="step-copy">
               <h3 data-i18n="firstSync">Check the first sync</h3>
-              <p data-i18n="connection.sync">Scroll down to <strong>Last sync</strong>. Contacts and messages can take time to appear after pairing. If the first sync stops, check Android’s Contacts and SMS permissions and tap <strong>Retry</strong> if offered.</p>
+              <p data-i18n="connection.sync">Scroll down to <strong>Last sync</strong>. Messages and call history can take time to appear. If the first sync stops, check SMS and call log permissions on Android and tap <strong>Retry</strong> if offered. The contact list updates locally.</p>
             </div>
             <figure class="shot">
               <a href="images/iphone-last-sync.webp">
@@ -398,24 +401,25 @@
         </section>
 
         <section class="chapter" id="messages">
-          <h2 data-i18n="messages.title"><span aria-hidden="true">15</span> Messages and contacts</h2>
+          <h2 data-i18n="messages.title"><span aria-hidden="true">15</span> Messages, contacts and blocking</h2>
           <div class="illustrated">
             <div class="step-copy">
               <h3 data-i18n="messages.contacts">Check your contacts</h3>
-              <p data-i18n="messages.contactsText">Tap <strong>Contacts</strong> in Astra on iPhone. Look for a contact saved on Android. If the list is empty, check Contacts access on Android and <a href="#connection">the first sync</a>.</p>
+              <p data-i18n="messages.contactsText">Open <strong>Contacts</strong> in Astra on iPhone. Names and photos come from the iPhone contacts you allow. Android uses its own contacts. You can see different names for the same number on the two phones. Favorites are independent.</p>
+              <p data-i18n="messages.contactsEdit">Adding, editing or deleting a contact changes that phone’s address book and can affect accounts linked to it. Astra no longer copies Android contacts to your iPhone. The update removes the old copy from Astra’s private iPhone storage without deleting contacts from either phone’s address book.</p>
             </div>
             <figure class="shot">
               <a href="images/iphone-contacts.webp">
                 <img data-i18n-alt="messages.contactsAlt" src="images/iphone-contacts.webp" width="750" height="212" loading="lazy" decoding="async" alt="Contacts heading and plus button in Astra on iPhone.">
                 <span data-i18n="guide.full">View full-size image</span>
               </a>
-              <figcaption data-i18n="messages.contactsCaption">Open Contacts to see the Android address book.</figcaption>
+              <figcaption data-i18n="messages.contactsCaption">Open Contacts to see the iPhone contacts you’ve allowed.</figcaption>
             </figure>
           </div>
           <div class="illustrated">
             <div class="step-copy">
               <h3 data-i18n="messages.sms">Send and receive an SMS</h3>
-              <p data-i18n="messages.smsText">Open <strong>Messages</strong>. Tap the pencil icon at the top right and choose a recipient, or open an existing conversation. Send a short SMS and ask for a reply.</p>
+              <p data-i18n="messages.smsText">Open <strong>Messages</strong>. Tap the pencil and enter a phone number or search for a contact. Select one number and check the full destination and SIM before sending. You can also open an existing conversation.</p>
             </div>
             <figure class="shot">
               <a href="images/iphone-messages.webp">
@@ -426,6 +430,10 @@
             </figure>
           </div>
           <p data-i18n="messages.missing">If messages are missing, confirm the Android SIM can send and receive SMS, the phones are connected, and Astra has Android SMS access. For actions like deleting messages or changing read status from iPhone, review the <a href="#default-apps">optional default messaging role</a>.</p>
+          <h3 data-i18n="messages.manage" id="blocked-contacts">Manage blocked numbers</h3>
+          <p data-i18n="messages.choose">In Astra on either phone, open <strong>Settings → Blocked Contacts</strong>. Search the list, enter one phone number or choose a contact from this phone. For a contact with several numbers, select just the number you want to block. To unblock, choose an individual entry.</p>
+          <p data-i18n="messages.confirm" class="notice warning"><strong>Review the effect on Android before confirming.</strong> Blocked numbers are shared. Blocking or unblocking from iPhone can change which calls and messages reach the connected Android phone. Apple’s system block list stays unchanged. Wait for Android to confirm the result.</p>
+          <p data-i18n="messages.modes">Android system blocking uses the phone’s system list when permitted. Astra-only blocking is limited to calls and messages Astra can handle. Carrier rules and emergency exceptions still apply. If the list is cached or the phone is disconnected, reconnect and refresh it before changing a number.</p>
         </section>
 
         <section class="chapter" id="sharing">
@@ -447,7 +455,9 @@
 
         <section class="chapter" id="troubleshooting">
           <h2 data-i18n="help.title"><span aria-hidden="true">17</span> Troubleshooting</h2>
-          <details><summary data-i18n="help.versions">Astra asks me to update both apps</summary><p data-i18n="help.versionsText">Android 74 works with iOS 86. The next pair, Android 76 and iOS 89, uses a different connection protocol. Pairing again cannot fix a mismatch. When both updates are offered, install them over your existing copies.</p></details>
+          <details><summary data-i18n="help.versions">Astra asks me to update both apps</summary><p data-i18n="help.versionsText">Check the build numbers, even if the version names look unchanged. Use Android build 76 with iOS build 89. Install the matching updates over the existing apps. Pairing again cannot fix a mismatch.</p></details>
+          <details><summary data-i18n="help.history">History is unavailable after updating</summary><p data-i18n="help.historyText">Unlock your iPhone, check that it has free storage and retry in Astra. Keep your data and pairing. If the problem persists, contact support with both build numbers and the error message. Keep database files private.</p></details>
+          <details><summary data-i18n="help.rules">A blocked number looks wrong or a change is pending</summary><p data-i18n="help.rulesText">Refresh Blocked Contacts on both phones. Check Android’s system list, the rule type and the exact number. If Astra cannot verify an old rule, review it on Android. Wait for Android to confirm the change. A withheld or late caller number may prevent early filtering.</p></details>
           <details><summary data-i18n="help.install">Android won’t install or update Astra</summary><p data-i18n="help.installText">Confirm you used the official download page and that the download finished. If Android, Play Protect or a managed-device policy blocks installation, keep protections enabled. Keep the existing app and send the exact error to <a href="#report">Astra support</a>.</p></details>
           <details><summary data-i18n="help.accessory">The Android phone doesn’t appear, or iOS says “Cannot Add Accessory”</summary><p data-i18n="help.accessoryText">Keep both phones unlocked and nearby. Check Bluetooth and Astra’s Nearby devices or Bluetooth access, then leave the Android QR screen open. Cancel if the intended phone is missing or unclear, make a fresh QR code and scan it again.</p></details>
           <details><summary data-i18n="help.expired">The code expired, or pairing was interrupted</summary><p data-i18n="help.expiredText">Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from Astra’s <strong>Settings</strong> or <strong>Link</strong> tab. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
@@ -455,7 +465,7 @@
           <details><summary data-i18n="help.helper">The helper stopped or Wireless debugging was lost</summary><p data-i18n="help.helperText">After a restart, unlock Android. Reconnect to trusted Wi-Fi and check Wireless debugging. Astra retries when it can. If it says the connection was not found, switch Wireless debugging off and on once, outside a call. Tap <strong>Start</strong> if the helper stays stopped. If Astra warns that call settings were not restored, restart the helper or restart Android before making another call.</p></details>
           <details><summary data-i18n="help.incoming">Incoming calls or notifications are missing</summary><p data-i18n="help.incomingText">Check that the Android SIM receives the call, Astra holds the default phone role, both devices show a link, and notifications are allowed. Review Focus or Do Not Disturb. If it happens while locked, include that detail in the report.</p></details>
           <details><summary data-i18n="help.audio">Audio only works in one direction</summary><p data-i18n="help.audioText">Check the helper state, iPhone microphone access, the call’s mute button, and the selected audio route. Use Android for the conversation if iPhone audio is unavailable. Report which side could hear, the route used, and whether Android could complete the call.</p></details>
-          <details><summary data-i18n="help.sms">SMS or contacts are unavailable</summary><p data-i18n="help.smsText">Check the Android SIM, Astra’s SMS or Contacts permission, and first-sync status. If the missing action edits or deletes a message, review the optional default messaging role.</p></details>
+          <details><summary data-i18n="help.sms">SMS or contacts are unavailable</summary><p data-i18n="help.smsText">For SMS, check the Android SIM, SMS access and first sync. Check the default messaging role for editing or deletion. For contacts, check access on the phone where the name is missing. On iPhone, check which contacts you selected for limited access. A contact saved only on Android will not appear on iPhone through Astra.</p></details>
           <details><summary data-i18n="help.sharing">Bluetooth tethering is unavailable</summary><p data-i18n="help.sharingText">Check the current release notes for support on your build. Turn off tethering if it interferes with calls or messages, then check whether the ordinary Astra connection recovers.</p></details>
         </section>
 
@@ -479,7 +489,7 @@
             <div class="step-copy">
               <h3 data-i18n="report.iphone">On iPhone</h3>
               <p data-i18n="report.iosText">In Astra, open <strong>Settings</strong> or <strong>Link</strong>. Scroll down and tap <strong>Link log</strong>.</p>
-              <p data-i18n="report.share">Tap the <strong>Share</strong> icon at the top right. Choose a private destination or save the log to send with the Android report.</p>
+              <p data-i18n="report.share">Use <strong>Preview Log</strong> to review the entries. Tap <strong>Share Log</strong> to save or privately share a TXT file. <strong>Clear Log</strong> asks for confirmation before removing the entries on this phone. It cannot remove files you already shared.</p>
             </div>
             <div class="shot-stack">
               <figure class="shot">
@@ -488,13 +498,6 @@
                   <span data-i18n="guide.full">View full-size image</span>
                 </a>
                 <figcaption data-i18n="report.iosCaption">Open Link log.</figcaption>
-              </figure>
-              <figure class="shot">
-                <a href="images/iphone-share-log.webp">
-                  <img data-i18n-alt="report.shareAlt" src="images/iphone-share-log.webp" width="750" height="212" loading="lazy" decoding="async" alt="Link log toolbar with the Share icon in the upper-right corner.">
-                  <span data-i18n="guide.full">View full-size image</span>
-                </a>
-                <figcaption data-i18n="report.shareCaption">Tap the square with the upward arrow.</figcaption>
               </figure>
             </div>
           </div>

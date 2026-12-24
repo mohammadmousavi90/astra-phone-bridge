@@ -38,9 +38,8 @@
         <div>
           <img class="app" src="how-to-setup/images/astra-icon.webp" width="82" height="82" alt="">
           <h1 data-i18n="ios.headline">Astra Phone Bridge<br><span>for iPhone</span></h1>
-          <p data-i18n="ios.intro" class="lead">Make calls, send SMS and view your Android contacts on your iPhone. The iOS beta is available through Apple TestFlight.</p>
-          <p data-i18n="ios.required"><strong>Android Gateway required.</strong> Keep your Android phone nearby with its active SIM and <a href="android">Astra Gateway installed</a>.</p>
-          <p data-i18n="transition.pair"><strong>Keep Android build 74 with iOS build 86.</strong> Android build 76 and iOS build 89 require each other. Wait until both updates are offered before installing either one.</p>
+          <p data-i18n="ios.intro" class="lead">Make calls and send SMS with your Android SIM. Use your iPhone contacts in Astra. Install the iOS beta through Apple TestFlight.</p>
+          <p data-i18n="ios.required"><strong>iOS build 89 requires Android build 76.</strong> Install the <a href="android">matching Android Gateway</a> on a nearby phone with an active SIM. Older builds cannot connect to this version.</p>
           <a data-i18n="ios.steps" class="button jump" href="#install">Installation steps <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="qr">
@@ -51,7 +50,9 @@
     </section>
     <section id="install" class="wrap install">
       <h2 data-i18n="ios.install">Install the iOS beta</h2>
-      <p data-i18n="ios.changes"><strong>Astra 1.0.1 (86)</strong> resumes interrupted text message transfers during the first sync and checks for gaps in recent calls. It gives slow Bluetooth transfers more time, checks for delayed clock readings and shows recovery tips when the Android audio helper stops.</p>
+      <p data-i18n="ios.changes"><strong>Astra 1.0.1 (89)</strong> uses your iPhone contacts and keeps your Astra favorites on this phone. You can allow access to selected contacts where supported, grant full access or use phone numbers without contact access.</p>
+      <p data-i18n="ios.changesBlocking">Use <a href="how-to-setup/#blocked-contacts">Settings → Blocked Contacts</a> to manage shared numbers. Changes here can affect calls and texts on the connected Android phone. Your iPhone’s system block list stays unchanged.</p>
+      <p data-i18n="ios.logs">Link log now lets you preview, share a TXT file or clear the log. Check the recipient’s full number before sending a message, especially if a contact has several numbers.</p>
       <ol class="steps">
         <li>
           <div><h3 data-i18n="ios.get">Get TestFlight</h3>
@@ -60,12 +61,12 @@
         </li>
         <li>
           <div><h3 data-i18n="ios.join">Join Astra Phone Bridge</h3>
-            <p data-i18n="ios.joinText">Open the beta invitation on your iPhone. In TestFlight, tap Accept if prompted, then Install. Use TestFlight for future updates.</p></div>
+            <p data-i18n="ios.joinText">Open the invitation on iPhone. Accept if prompted, then install build 89. If you already have Astra, tap Update in TestFlight. Keep both apps installed while you update.</p></div>
           <a data-i18n="ios.joinButton" class="button" href="https://testflight.apple.com/join/RANrTyQZ">Join Astra Beta <span class="external" aria-hidden="true">→</span></a>
         </li>
         <li>
-          <div><h3 data-i18n="ios.pair">Pair your phones</h3>
-            <p data-i18n="ios.pairText">Turn on Bluetooth on both phones. Follow the setup guide to prepare the Android Gateway, then use Astra on your iPhone to scan the pairing code shown on Android.</p></div>
+          <div><h3 data-i18n="ios.pair">Connect both phones</h3>
+            <p data-i18n="ios.pairText">Turn on Bluetooth and open both apps. If you’re already paired, check for Connected. The upgrade removes the old Android contact copy from Astra’s private storage on iPhone and leaves both native address books alone. For first-time pairing, scan the Android pairing code in Astra on iPhone.</p></div>
           <a data-i18n="guide" class="button contrast" href="how-to-setup/">How to Setup <span aria-hidden="true">→</span></a>
         </li>
       </ol>

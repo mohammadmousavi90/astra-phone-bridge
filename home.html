@@ -7,7 +7,7 @@
   <link rel="icon" href="how-to-setup/images/astra-icon.webp" type="image/webp">
   <link rel="stylesheet" href="astra.css">
   <title data-i18n="home.title">Astra Phone Bridge | Android calls and SMS on your iPhone</title>
-  <meta data-i18n-content="home.description" name="description" content="Connect an Android phone to your iPhone over Bluetooth. Use the Android SIM for calls and SMS, and see your Android contacts in Astra.">
+  <meta data-i18n-content="home.description" name="description" content="Use the SIM in your Android phone for calls and SMS on iPhone. Each device uses its own contacts. Update both apps together.">
   <script src="language.js"></script>
   <script defer src="fa.js"></script>
 </head>
@@ -38,8 +38,8 @@
         <div>
           <p data-i18n="home.beta" class="badge">Public beta</p>
           <h1 data-i18n="home.headline">Android calls<br>and texts on<br><span>your iPhone.</span></h1>
-          <p data-i18n="home.intro" class="lead">Keep your SIM in your Android phone. Astra connects it to your iPhone over Bluetooth so you can make calls, send SMS and see your contacts.</p>
-          <p data-i18n="transition.pair"><strong>Keep Android build 74 with iOS build 86.</strong> Android build 76 and iOS build 89 require each other. Wait until both updates are offered before installing either one.</p>
+          <p data-i18n="home.intro" class="lead">Keep your SIM in your Android phone. Use Bluetooth to make calls and send texts on your iPhone with the contacts you already have there.</p>
+          <p data-i18n="home.compatibility"><strong>Update both phones together.</strong> Android build 76 and iOS build 89 work as a pair. Neither connects to an older version.</p>
           <div class="actions">
             <a data-i18n="download.android" class="button" href="android">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
@@ -70,8 +70,8 @@
       </div>
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-16c4 1 4 7 0 8m2 3q3 1 3 5"/></svg>
-        <h2 data-i18n="home.contacts">Contact sync</h2>
-        <p data-i18n="home.contactsText">Find contacts saved on Android and call them from Astra on your iPhone.</p>
+        <h2 data-i18n="home.contacts">Local contacts</h2>
+        <p data-i18n="home.contactsText">Each phone uses its own names, photos and favorites. Contact access is optional.</p>
       </div>
       <div>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 11-6 5V2l6 5L6 18"/></svg>
@@ -90,7 +90,7 @@
             <li><h3 data-i18n="home.pair">Pair the phones</h3>
               <p data-i18n="home.pairText">In Astra on Android, tap Pair iPhone. Scan the pairing code in Astra on your iPhone and confirm any matching Bluetooth prompts.</p></li>
             <li><h3 data-i18n="firstSync">Check the first sync</h3>
-              <p data-i18n="home.syncText">Look for Connected in Settings or Link on your iPhone. Check Last sync to see when Astra last updated your contacts and messages.</p></li>
+              <p data-i18n="home.syncText">Look for Connected in Settings or Link on iPhone. Last sync shows when Astra last updated messages and call history.</p></li>
           </ol>
         </div>
         <figure class="example">
@@ -102,10 +102,11 @@
     <section class="wrap start">
       <h2 data-i18n="home.start">Getting started</h2>
       <p data-i18n="home.startText" class="lead">Install Astra on both phones. You’ll need internet access for installation and Bluetooth on both devices.</p>
+      <p data-i18n="home.blocking">Blocked phone numbers are shared. Use <a href="how-to-setup/#blocked-contacts">Blocked Contacts</a> in Settings on either phone to manage blocking on Android.</p>
       <div class="requirements">
         <div>
           <h3 data-i18n="home.android">Android Gateway</h3>
-          <p data-i18n="home.requireAndroid">Use Android 8 or later with an active SIM for voice and SMS. Set Astra as the default phone app for calls. Grant access to contacts and SMS to sync them.</p>
+          <p data-i18n="home.requireAndroid">Use Android 8 or later with an active SIM for voice and SMS. Set Astra as the default phone app for calls. Allow SMS access for text messages.</p>
           <p data-i18n="home.requireAudio">For call audio on iPhone, you need a compatible Android phone and the Audio helper. Standard setup uses Android 11 or later and trusted Wi-Fi for Wireless debugging.</p>
         </div>
         <div>

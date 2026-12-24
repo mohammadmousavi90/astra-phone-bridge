@@ -37,8 +37,7 @@
       <div class="wrap split">
         <div>
           <h1 data-i18n="policy.headline">Astra <span>privacy policy</span></h1>
-          <p data-i18n="policy.scope" class="lead">This policy covers Astra Phone Bridge for iPhone and Astra Android Gateway beta.</p>
-          <p data-i18n="policy.transition">The contact-sharing descriptions below apply to Android 74 and iOS 86. The next pair uses separate address books. See the changes below before updating both apps.</p>
+          <p data-i18n="policy.scope" class="lead">This policy covers Astra Phone Bridge for iPhone and the Astra Android Gateway beta. The contact changes below apply to Android build 76 and iOS build 89.</p>
         </div>
         <div class="symbol" aria-hidden="true">
           <svg viewBox="0 0 64 64">
@@ -52,10 +51,16 @@
     <article class="wrap reading policy">
       <section>
         <h2 data-i18n="policy.exchange">What the phones exchange</h2>
-        <p data-i18n="policy.exchangeText">When you pair your devices, the gateway uses its cellular service to place and receive calls and send and receive SMS. Depending on the features you use and the permissions you grant, the paired devices exchange phone numbers, contacts, SMS text, call history, SIM and device status, call controls and live call audio. The camera reads the pairing QR and the iPhone microphone supplies outgoing speech. The app encrypts the Bluetooth session. The audited call path does not save call recordings.</p>
-        <p data-i18n="policy.transitionData"><strong>Android 76 and iOS 89.</strong> These builds use optional contact access on each phone. Astra stops copying Android contacts to your iPhone. Names, photos and favorites stay separate. The upgrade removes the old copy from Astra’s private iPhone storage and leaves your native contacts alone. Older backups can still contain that copy.</p>
-        <p data-i18n="policy.transitionBlocking">The paired phones still share blocked phone numbers and the status needed to manage them. Android enforces blocking. A change in Settings → Blocked Contacts on iPhone can affect calls and texts on Android. System rules and Astra-only rules differ in scope. This leaves the iPhone system block list unchanged.</p>
-        <p data-i18n="policy.transitionPrivacy">The iPhone upgrade also removes outdated Astra message and missed-call alerts and requests a one-time cleanup of previous Astra messaging suggestions in Siri. Contact details used in new alerts come from contacts you allow on that phone.</p>
+        <p data-i18n="policy.exchangeText">The Android Gateway uses its cellular service for calls and SMS. Depending on features and permissions, the paired phones exchange communication addresses, SMS content, call history, SIM and device status, call controls and live call audio. The camera reads the pairing QR and the iPhone microphone supplies outgoing speech. The app encrypts the Bluetooth session. The audited call path does not save call recordings.</p>
+      </section>
+      <section>
+        <h2 data-i18n="policy.contacts">Contacts and favorites</h2>
+        <p data-i18n="policy.contactsText">Each app can use its own phone’s contacts with your permission. Access is optional. On supported iPhones you can allow selected contacts. Astra no longer copies the Android address book to your iPhone. Contact names, photos, labels, email addresses and favorites stay separate. Astra on iPhone saves local contact references for favorites. Changes to a native contact can also affect accounts you’ve connected to that phone.</p>
+      </section>
+      <section>
+        <h2 data-i18n="policy.shared">Shared blocked numbers</h2>
+        <p data-i18n="policy.sharedText">The phones share blocked phone numbers and the status, request identifiers and list revisions needed to confirm and reconcile changes. Each phone looks up names locally. A request from Settings → Blocked Contacts on iPhone targets the selected number on Android and can affect calls and texts there. It leaves the iPhone system list unchanged.</p>
+        <p data-i18n="policy.enforce">Android manages blocking. System blocking uses the Android system list when permitted. Astra-only rules apply to the calls and messages the app can handle. An offline phone can show a saved list that is out of date. Reconnect and refresh to check the current status.</p>
       </section>
       <section>
         <h2 data-i18n="policy.recipients">Who can receive data</h2>
@@ -63,7 +68,9 @@
       </section>
       <section>
         <h2 data-i18n="policy.local">What stays on the devices</h2>
-        <p data-i18n="policy.localText">The iPhone keeps a local snapshot of synced messages, contacts, call information and queued messages. It stores pairing material in the device Keychain. The Android Gateway stores pairing and helper settings locally. Android’s cellular records remain in the system’s phone, SMS and contact stores. Local troubleshooting records include device and connection events. The iPhone’s link journal keeps up to 400 entries. Android can prepare a problem report for you to share with a destination you choose.</p>
+        <p data-i18n="policy.localText">The iPhone keeps synced SMS and call information, queued messages, conversation preferences and the last known block list in private app storage. Pairing material is stored in the device Keychain. Android stores pairing, blocking and helper settings locally. Android’s cellular records remain in the system’s phone, SMS and contact stores. Local troubleshooting records include device and connection events. The iPhone’s link journal keeps up to 400 entries. You can share a TXT copy of the iPhone log or an Android problem report with a destination you choose.</p>
+        <p data-i18n="policy.migration">Earlier versions, including Android 74 and iOS 86, could sync contacts from Android. Update both apps in place. The iPhone upgrade removes the old contact copy and cached caller names from Astra’s private history. It leaves both native address books intact. Old backups may still contain prior copies. If a file is damaged, Astra can retain it for recovery instead of replacing it with empty history.</p>
+        <p data-i18n="policy.siri">On supported iPhones, Astra may provide sender details to iOS for communication notifications and Siri suggestions. During the upgrade Astra requests a one-time cleanup of its older messaging interactions and removes outdated message and missed-call alerts. Some Astra suggestions may disappear. Your personal shortcuts and other apps’ interactions are outside this cleanup.</p>
         <p data-i18n="policy.logs">Android build 8 logs network-control timing, operation type and state in the device system log. When optional troubleshooting directories have been set up on the device, the Gateway and helper also keep rotating local files for these events. The recorder does not upload them or record call audio, message contents or pairing secrets.</p>
       </section>
       <section>
@@ -73,6 +80,7 @@
       <section>
         <h2 data-i18n="policy.controls">Your controls</h2>
         <p data-i18n="policy.controlsText">Unpairing from the iPhone ends that pairing and clears its synced snapshot. The local connection journal is separate. Unpairing does not erase the original Android records, other apps’ histories, backups or recipients’ copies. You can revoke Bluetooth, microphone, camera or Android feature permissions in system settings. To withdraw the Android helper’s debugging access, use Android’s Wireless debugging settings to forget its pairing. Features that need the withdrawn access will stop working.</p>
+        <p data-i18n="policy.permissions">Change Contacts access in each phone’s settings. You can still pair and use numbers without it. Clearing Link log on iPhone does not recall copies already saved or shared. Unpairing does not remove rules on Android.</p>
       </section>
       <section>
         <h2 data-i18n="policy.pages">Download and policy pages</h2>
@@ -86,7 +94,7 @@
         <h2 data-i18n="policy.retention">Publisher, retention and deletion requests</h2>
         <p data-i18n="policy.retentionText">Mohammad Mousavi publishes Astra. If you send the publisher a support message or an optional report, the publisher uses it to respond to your request and retains it until that request is resolved. You may request deletion of material you sent or ask a privacy question by emailing <a href="mailto:m.mohammad021.2@gmail.com">m.mohammad021.2@gmail.com</a>. This procedure covers the publisher’s copies. Apple manages its own TestFlight records, and cellular providers manage their own records.</p>
       </section>
-      <p data-i18n="policy.updated">Updated 24 December 2026 to explain how contact access changes between builds.</p>
+      <p data-i18n="policy.updated">Updated 24 December 2026 for local contacts and shared blocked phone numbers.</p>
       <p data-i18n="policy.links"><a href="../home">Home</a> · <a href="../android">Android Gateway setup and downloads</a></p>
     </article>
   </main>
