@@ -39,7 +39,7 @@
         <div>
           <h1 data-i18n="guide.headline">How to <span>Setup</span></h1>
           <p data-i18n="guide.intro" class="lead">Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
-          <p data-i18n="guide.compatibility"><strong>Android 78 requires Android 11 or later.</strong> iOS 89 remains available. Keep 76 with 89 or update Android first in place. Wait for the next iPhone beta before testing new call controls.</p>
+          <p data-i18n="guide.compatibility"><strong>Install Android 78 first, then iOS 91.</strong> Update in place to keep your data and pairing. Older gateways restrict calls from iOS 91.</p>
           <div class="actions">
             <a data-i18n="guide.start" class="button" href="#before-you-start">Start setup <span aria-hidden="true">↓</span></a>
             <a data-i18n="guide.fix" class="button contrast" href="#troubleshooting">Troubleshoot a connection</a>
@@ -114,7 +114,7 @@
             <li data-i18n="guide.invite">On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
             <li data-i18n="guide.iosUpdate">Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. Find your version at the bottom of Astra’s <strong>Settings</strong> tab. Some builds call this tab <strong>Link</strong>.</li>
           </ol>
-          <p data-i18n="guide.otherBeta" class="notice"><strong>Using iOS 89?</strong> You can keep Android 76 with it. Android 78 selects the audio route automatically even when an older iPhone app shows manual controls.</p>
+          <p data-i18n="guide.otherBeta" class="notice"><strong>Still on iOS 89?</strong> Update Android before installing iOS 91. Older iPhone controls cannot change the new automatic audio policy.</p>
         </section>
 
         <section class="chapter" id="android-permissions">
@@ -240,6 +240,7 @@
           <h2 data-i18n="audio.title"><span aria-hidden="true">09</span> Astra Audio helper <span class="platform">Android</span></h2>
           <div class="step">
             <div class="step-copy">
+              <p data-i18n="guide.consent78">Only authorize the helper on your own Android phone. Review optional recovery access at step 4. Audio selection is automatic. Some phones, including Galaxy A12, may lack two-way audio. Do not assume the Android microphone is isolated.</p>
               <p data-i18n="audio.start">On Android 78, Call audio shows status only. After authorizing Wireless debugging, go to Setup step 4 and choose <strong>Start the audio helper</strong> if stopped. Approve automatic recovery only if you want it. You can turn it off at step 4.</p>
               <p data-i18n="audio.safety" class="notice warning">Do not change debugging during a call. If Android audio does not return, end the call and check the local microphone before calling again. Calls may be unavailable on some MediaTek phones including Galaxy A12.</p>
               <p data-i18n="audio.recovery"><strong>Optional:</strong> You can enable <strong>Automatic helper recovery</strong> after Android permissions are set and the helper has run. It gives Astra Android’s broader permission to modify secure system settings. Astra uses that permission to request Wireless debugging when needed. Android still controls network approval, and recovery can depend on the phone and network.</p>
@@ -469,7 +470,7 @@
           <div class="step">
             <div class="step-copy">
               <h3 data-i18n="report.android">On Android</h3>
-              <p data-i18n="report.androidText">In Android 78 open <strong>Settings → Log → Link log</strong>. In 76 use Help → Send a problem report. Review before sharing privately.</p>
+              <p data-i18n="report.androidText">Open <strong>Settings → Log → Link log</strong>. Review the log and share privately. Clearing it does not delete exported files.</p>
             </div>
 
           </div>
