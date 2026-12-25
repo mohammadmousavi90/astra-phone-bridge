@@ -68,10 +68,10 @@
       </section>
       <section>
         <h2 data-i18n="policy.local">What stays on the devices</h2>
-        <p data-i18n="policy.localText">The iPhone keeps synced SMS and call information, queued messages, conversation preferences and the last known block list in private app storage. Pairing material is stored in the device Keychain. Android stores pairing, blocking and helper settings locally. Android’s cellular records remain in the system’s phone, SMS and contact stores. Local troubleshooting records include device and connection events. The iPhone’s link journal keeps up to 400 entries. You can share a TXT copy of the iPhone log or an Android problem report with a destination you choose.</p>
+        <p data-i18n="policy.localText">The iPhone keeps synced SMS and call information, queued messages, conversation preferences and the last known block list in private app storage. Pairing material is stored in the device Keychain. Android stores pairing, blocking and helper settings locally. Android’s cellular records remain in the system’s phone, SMS and contact stores. Local troubleshooting records include device and connection events. The iPhone’s link journal keeps up to 400 entries. You can share a TXT copy of the iPhone log or an Android Link log with a destination you choose.</p>
         <p data-i18n="policy.migration">Earlier versions, including Android 74 and iOS 86, could sync contacts from Android. Update both apps in place. The iPhone upgrade removes the old contact copy and cached caller names from Astra’s private history. It leaves both native address books intact. Old backups may still contain prior copies. If a file is damaged, Astra can retain it for recovery instead of replacing it with empty history.</p>
         <p data-i18n="policy.siri">On supported iPhones, Astra may provide sender details to iOS for communication notifications and Siri suggestions. During the upgrade Astra requests a one-time cleanup of its older messaging interactions and removes outdated message and missed-call alerts. Some Astra suggestions may disappear. Your personal shortcuts and other apps’ interactions are outside this cleanup.</p>
-        <p data-i18n="policy.logs">Android build 8 logs network-control timing, operation type and state in the device system log. When optional troubleshooting directories have been set up on the device, the Gateway and helper also keep rotating local files for these events. The recorder does not upload them or record call audio, message contents or pairing secrets.</p>
+        <p data-i18n="policy.logs">On Android 78, the Link log includes connection, setup, helper and audio diagnostics. Review it before sharing. Clearing it does not delete copies you have exported. The optional helper uses Wireless debugging for local shell access to call audio and network controls. Automatic recovery separately requests permission to modify secure system settings to restore Wireless debugging. Turn recovery off in setup step 4 and review whether the permission has been removed.</p>
       </section>
       <section>
         <h2 data-i18n="policy.messaging">Optional Android messaging role</h2>
@@ -94,7 +94,7 @@
         <h2 data-i18n="policy.retention">Publisher, retention and deletion requests</h2>
         <p data-i18n="policy.retentionText">Mohammad Mousavi publishes Astra. If you send the publisher a support message or an optional report, the publisher uses it to respond to your request and retains it until that request is resolved. You may request deletion of material you sent or ask a privacy question by emailing <a href="mailto:m.mohammad021.2@gmail.com">m.mohammad021.2@gmail.com</a>. This procedure covers the publisher’s copies. Apple manages its own TestFlight records, and cellular providers manage their own records.</p>
       </section>
-      <p data-i18n="policy.updated">Updated 24 December 2026 for local contacts and shared blocked phone numbers.</p>
+      <p data-i18n="policy.updated">Updated 25 December 2026 for Android helper access and local logs.</p>
       <p data-i18n="policy.links"><a href="../home">Home</a> · <a href="../android">Android Gateway setup and downloads</a></p>
     </article>
   </main>

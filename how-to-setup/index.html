@@ -39,7 +39,7 @@
         <div>
           <h1 data-i18n="guide.headline">How to <span>Setup</span></h1>
           <p data-i18n="guide.intro" class="lead">Set up your Android Gateway, link your iPhone, and check that calls and messages reach both phones.</p>
-          <p data-i18n="guide.compatibility"><strong>Use Android 1.0.2 (76) with iOS 1.0.1 (89).</strong> Update both together. Mixing these builds with earlier versions prevents the phones from connecting.</p>
+          <p data-i18n="guide.compatibility"><strong>Android 78 requires Android 11 or later.</strong> iOS 89 remains available. Keep 76 with 89 or update Android first in place. Wait for the next iPhone beta before testing new call controls.</p>
           <div class="actions">
             <a data-i18n="guide.start" class="button" href="#before-you-start">Start setup <span aria-hidden="true">↓</span></a>
             <a data-i18n="guide.fix" class="button contrast" href="#troubleshooting">Troubleshoot a connection</a>
@@ -88,9 +88,9 @@
 
         <section class="chapter" id="before-you-start">
           <h2 data-i18n="guide.before"><span aria-hidden="true">02</span> Before you start</h2>
-          <p data-i18n="guide.existing" class="notice warning"><strong>Already using Astra?</strong> Check that TestFlight offers build 89, then update both apps in place. Keep your pairing and data. Open both apps and <a href="#connection">check the connection</a>. If the phones are already paired, skip the pairing steps.</p>
+          <p data-i18n="guide.existing" class="notice warning"><strong>Already paired?</strong> Install the Android APK over your existing app. Keep your data and pairing. Open both apps and <a href="#connection">check the connection</a>.</p>
           <ul>
-            <li data-i18n="guide.android"><strong>Android phone:</strong> The Gateway package requires Android 8 or later. The standard Wireless debugging audio setup below requires Android 11 or later. Audio support also depends on the phone’s software.</li>
+            <li data-i18n="guide.android"><strong>Android phone:</strong> The Gateway package requires Android 11 or later. The standard Wireless debugging audio setup below requires Android 11 or later. Audio support also depends on the phone’s software.</li>
             <li data-i18n="guide.iphone"><strong>iPhone:</strong> The reviewed Astra builds target iOS 16 or later. Check TestFlight eligibility for the beta offered to you. The Apple accessory setup flow requires iOS 18 or later. The prompts and order can vary with the installed beta and iOS version.</li>
             <li data-i18n="guide.duringSetup"><strong>During setup:</strong> Use internet access to install the apps, turn Bluetooth on for both phones, and keep them close and charged. Connect Android to trusted Wi-Fi for Wireless debugging.</li>
             <li data-i18n="guide.duringUse"><strong>During use:</strong> Keep Android powered on and within Bluetooth range. Use an active SIM with voice and SMS service on Android for carrier features. The two apps communicate over Bluetooth. Wi-Fi can still be needed to start or recover the helper.</li>
@@ -114,7 +114,7 @@
             <li data-i18n="guide.invite">On the iPhone, open the <a href="https://testflight.apple.com/join/RANrTyQZ">Astra Phone Bridge beta invitation</a>. Accept the invitation in TestFlight when offered.</li>
             <li data-i18n="guide.iosUpdate">Tap <strong>Install</strong>, then open Astra. For updates, open TestFlight and tap <strong>Update</strong> when a new build is available. Find your version at the bottom of Astra’s <strong>Settings</strong> tab. Some builds call this tab <strong>Link</strong>.</li>
           </ol>
-          <p data-i18n="guide.otherBeta" class="notice"><strong>Older build in TestFlight?</strong> Keep Android 74 with iOS 86 until both updates are available to you. If one app has already updated, install the matching update on the other phone as soon as it is offered.</p>
+          <p data-i18n="guide.otherBeta" class="notice"><strong>Using iOS 89?</strong> You can keep Android 76 with it. Android 78 selects the audio route automatically even when an older iPhone app shows manual controls.</p>
         </section>
 
         <section class="chapter" id="android-permissions">
@@ -238,19 +238,13 @@
 
         <section class="chapter" id="audio-helper">
           <h2 data-i18n="audio.title"><span aria-hidden="true">09</span> Astra Audio helper <span class="platform">Android</span></h2>
-          <div class="illustrated">
+          <div class="step">
             <div class="step-copy">
-              <p data-i18n="audio.start">The helper carries call audio to and from the iPhone on supported Android phones. Astra tries to start it after Wireless debugging pairs. If it shows <strong>Stopped</strong>, confirm Wi-Fi and Wireless debugging are on, then tap <strong>Start</strong> in <strong>Audio helper</strong>. Android may switch Wireless debugging off after a restart or Wi-Fi loss. Turn it back on if prompted and unlock Android after a restart.</p>
-              <p data-i18n="audio.safety" class="notice warning">USB debugging is separate from Wireless debugging. Do not change debugging settings during a call. An experimental audio method on some MediaTek phones requires USB debugging to be on. If the helper stops unexpectedly, the Android microphone may stay muted until the helper or phone restarts.</p>
+              <p data-i18n="audio.start">On Android 78, Call audio shows status only. After authorizing Wireless debugging, go to Setup step 4 and choose <strong>Start the audio helper</strong> if stopped. Approve automatic recovery only if you want it. You can turn it off at step 4.</p>
+              <p data-i18n="audio.safety" class="notice warning">Do not change debugging during a call. If Android audio does not return, end the call and check the local microphone before calling again. Calls may be unavailable on some MediaTek phones including Galaxy A12.</p>
               <p data-i18n="audio.recovery"><strong>Optional:</strong> You can enable <strong>Automatic helper recovery</strong> after Android permissions are set and the helper has run. It gives Astra Android’s broader permission to modify secure system settings. Astra uses that permission to request Wireless debugging when needed. Android still controls network approval, and recovery can depend on the phone and network.</p>
             </div>
-            <figure class="shot">
-              <a href="images/android-audio-helper.webp">
-                <img data-i18n-alt="audio.alt" src="images/android-audio-helper.webp" width="668" height="182" loading="lazy" decoding="async" alt="Astra Call audio settings showing the Audio helper in the Stopped state and a Start button.">
-                <span data-i18n="guide.full">View full-size image</span>
-              </a>
-              <figcaption data-i18n="audio.caption">If the Audio helper shows Stopped, check Wireless debugging, then tap Start.</figcaption>
-            </figure>
+
           </div>
         </section>
 
@@ -455,14 +449,14 @@
 
         <section class="chapter" id="troubleshooting">
           <h2 data-i18n="help.title"><span aria-hidden="true">17</span> Troubleshooting</h2>
-          <details><summary data-i18n="help.versions">Astra asks me to update both apps</summary><p data-i18n="help.versionsText">Check the build numbers, even if the version names look unchanged. Use Android build 76 with iOS build 89. Install the matching updates over the existing apps. Pairing again cannot fix a mismatch.</p></details>
+          <details><summary data-i18n="help.versions">Astra asks me to update both apps</summary><p data-i18n="help.versionsText">Check the build number on each phone. Update Android first. An older gateway can limit dialing, answering and transferring calls from a newer iPhone app. Pairing again does not update either app.</p></details>
           <details><summary data-i18n="help.history">History is unavailable after updating</summary><p data-i18n="help.historyText">Unlock your iPhone, check that it has free storage and retry in Astra. Keep your data and pairing. If the problem persists, contact support with both build numbers and the error message. Keep database files private.</p></details>
           <details><summary data-i18n="help.rules">A blocked number looks wrong or a change is pending</summary><p data-i18n="help.rulesText">Refresh Blocked Contacts on both phones. Check Android’s system list, the rule type and the exact number. If Astra cannot verify an old rule, review it on Android. Wait for Android to confirm the change. A withheld or late caller number may prevent early filtering.</p></details>
           <details><summary data-i18n="help.install">Android won’t install or update Astra</summary><p data-i18n="help.installText">Confirm you used the official download page and that the download finished. If Android, Play Protect or a managed-device policy blocks installation, keep protections enabled. Keep the existing app and send the exact error to <a href="#report">Astra support</a>.</p></details>
           <details><summary data-i18n="help.accessory">The Android phone doesn’t appear, or iOS says “Cannot Add Accessory”</summary><p data-i18n="help.accessoryText">Keep both phones unlocked and nearby. Check Bluetooth and Astra’s Nearby devices or Bluetooth access, then leave the Android QR screen open. Cancel if the intended phone is missing or unclear, make a fresh QR code and scan it again.</p></details>
           <details><summary data-i18n="help.expired">The code expired, or pairing was interrupted</summary><p data-i18n="help.expiredText">Make a fresh code with <strong>Pair iPhone</strong> on Android and scan it from Astra’s <strong>Settings</strong> or <strong>Link</strong> tab. Compare any new Bluetooth numbers on both phones. For a Wireless debugging code, reopen Android’s pairing-code screen and enter the new code in Astra’s notification.</p></details>
           <details><summary data-i18n="help.connecting">One phone is connected and the other is still connecting</summary><p data-i18n="help.connectingText">Keep the phones close, return to Astra on both, check Bluetooth access and give the link time to recover. If it stays stuck, capture reports from the same attempt before changing the pairing.</p></details>
-          <details><summary data-i18n="help.helper">The helper stopped or Wireless debugging was lost</summary><p data-i18n="help.helperText">After a restart, unlock Android. Reconnect to trusted Wi-Fi and check Wireless debugging. Astra retries when it can. If it says the connection was not found, switch Wireless debugging off and on once, outside a call. Tap <strong>Start</strong> if the helper stays stopped. If Astra warns that call settings were not restored, restart the helper or restart Android before making another call.</p></details>
+          <details><summary data-i18n="help.helper">The helper stopped or Wireless debugging was lost</summary><p data-i18n="help.helperText">Unlock Android, reconnect to trusted Wi-Fi and check Wireless debugging. Outside a call use <strong>Start the audio helper</strong> in step 4. If settings were not restored, restart the helper or Android before another call.</p></details>
           <details><summary data-i18n="help.incoming">Incoming calls or notifications are missing</summary><p data-i18n="help.incomingText">Check that the Android SIM receives the call, Astra holds the default phone role, both devices show a link, and notifications are allowed. Review Focus or Do Not Disturb. If it happens while locked, include that detail in the report.</p></details>
           <details><summary data-i18n="help.audio">Audio only works in one direction</summary><p data-i18n="help.audioText">Check the helper state, iPhone microphone access, the call’s mute button, and the selected audio route. Use Android for the conversation if iPhone audio is unavailable. Report which side could hear, the route used, and whether Android could complete the call.</p></details>
           <details><summary data-i18n="help.sms">SMS or contacts are unavailable</summary><p data-i18n="help.smsText">For SMS, check the Android SIM, SMS access and first sync. Check the default messaging role for editing or deletion. For contacts, check access on the phone where the name is missing. On iPhone, check which contacts you selected for limited access. A contact saved only on Android will not appear on iPhone through Astra.</p></details>
@@ -472,18 +466,12 @@
         <section class="chapter" id="report">
           <h2 data-i18n="report.title"><span aria-hidden="true">18</span> Send a diagnostic report</h2>
           <p data-i18n="report.repeat">Repeat the issue once if it’s safe. Export both reports immediately after the same attempt.</p>
-          <div class="illustrated">
+          <div class="step">
             <div class="step-copy">
               <h3 data-i18n="report.android">On Android</h3>
-              <p data-i18n="report.androidText">In Astra settings, find <strong>Help → Send a problem report</strong>. Use the Android share sheet to save the generated report or share it privately.</p>
+              <p data-i18n="report.androidText">In Android 78 open <strong>Settings → Log → Link log</strong>. In 76 use Help → Send a problem report. Review before sharing privately.</p>
             </div>
-            <figure class="shot">
-              <a href="images/android-send-problem-report.webp">
-                <img data-i18n-alt="report.androidAlt" src="images/android-send-problem-report.webp" width="668" height="105" loading="lazy" decoding="async" alt="Send a problem report button in Android Astra.">
-                <span data-i18n="guide.full">View full-size image</span>
-              </a>
-              <figcaption data-i18n="report.androidCaption">Use Send a problem report on Android, then choose a private destination.</figcaption>
-            </figure>
+
           </div>
           <div class="illustrated">
             <div class="step-copy">

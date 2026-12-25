@@ -40,10 +40,10 @@
           <img class="app" src="how-to-setup/images/astra-icon.webp" width="82" height="82" alt="">
           <h1 data-i18n="android.headline">Astra <span>Android Gateway</span></h1>
           <p data-i18n="android.intro" class="lead">Use your Android phone’s SIM for calls and SMS on your iPhone. Install the Gateway on Android, then follow the guide for both phones.</p>
-          <p data-i18n="android.beta"><strong>Astra Android 1.0.2 (76)</strong> · External Test Release · Beta</p>
-          <p data-i18n="android.compatibility"><strong>Requires iOS 1.0.1 (89).</strong> Check <a href="ios">TestFlight on your iPhone</a> first. Update both apps together. Build 76 cannot connect to iOS build 86.</p>
+          <p data-i18n="android.beta"><strong>Astra Android 1.0.2 (78)</strong> · External Test Release · Beta</p>
+          <p data-i18n="android.compatibility"><strong>Android 11 or later.</strong> Install build 78 over your current app before updating <a href="ios">Astra on iPhone</a>. TestFlight still offers 89. Wait for 91 before testing the new call controls.</p>
           <div class="actions">
-            <a data-i18n-aria-label="android.apkLabel" data-i18n="android.apk" class="button" href="Astra-1.0.2-Android-build76.apk" download aria-label="Download APK for Astra Android 1.0.2 (76)">
+            <a data-i18n-aria-label="android.apkLabel" data-i18n="android.apk" class="button" href="Astra-1.0.2-Android-build78.apk" download aria-label="Download APK for Astra Android 1.0.2 (78)">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
               </svg>Download APK
@@ -62,25 +62,25 @@
         <h2 data-i18n="android.notes">Release notes</h2>
         <p data-i18n="android.contacts">Each phone now uses its own contacts. Names, photos and favorites stay separate. Contact access is optional, and Astra no longer copies your Android address book to your iPhone.</p>
         <p data-i18n="android.blocks">Blocked phone numbers stay shared. In <a href="how-to-setup/#blocked-contacts">Settings → Blocked Contacts</a> on either phone, choose one number and check the confirmation. Android applies the rule. An Astra-only rule covers fewer situations than Android system blocking.</p>
-        <p data-i18n="android.data">On slow Bluetooth connections, Astra adjusts how much it sends at once. Calls and new texts can get through while a large sync waits for the iPhone.</p>
-        <p data-i18n="android.fixes">Astra looks for the Audio helper again when Android changes the Wireless debugging port. If Android rejects the saved authorization, Pair returns in setup step 4. When Astra is your default phone app, it uses the proximity sensor to turn off the screen at your ear during handset calls.</p>
+        <p data-i18n="android.data">After an Android restart, unlock the phone so Astra can reconnect. The first connection attempt may still fail.</p>
+        <p data-i18n="android.fixes">Astra chooses the audio route automatically. The microphone setting and audio self-test have been removed. To review connection issues, open Settings → Log → Link log. Review the file before sharing it privately.</p>
         <p data-i18n="android.renew">Android may expire the helper’s authorization after seven days. The optional setup item explains the system setting and how it affects other authorized devices. See <a href="how-to-setup/#wireless-debugging">Wireless debugging</a>.</p>
-        <p data-i18n="android.caution">Automatic call audio on some MediaTek phones is experimental and awaits real-device validation. Test with a consenting caller in a private place. The other caller may hear sounds near the Android phone or hear silence. Bluetooth internet sharing and reconnection after leaving range are still under investigation.</p>
+        <p data-i18n="android.caution">Call audio may be unavailable on Galaxy A12 and other MediaTek phones. Microphone isolation depends on the device. Use a private space and end the call if either voice is missing or sounds near Android reach the other party.</p>
         <p data-i18n="android.update"><strong>Already paired?</strong> Install the APK over the existing Gateway and update Astra on your iPhone in TestFlight. Open both apps and check that they reconnect. Keep your pairing and app data.</p>
       </section>
       <section>
         <h2 data-i18n="android.licenses">Licenses and relinking tools</h2>
-        <p data-i18n="android.zipText">The build 76 ZIP includes licenses, SPAKE2 sources and relinking tools.</p>
-        <a data-i18n-aria-label="android.zipLabel" data-i18n="android.zip" class="button contrast" href="Astra-1.0.2-Android-build76-Relinking.zip" download aria-label="Download relinking ZIP for Astra Android 1.0.2 (76)">Download relinking ZIP <span aria-hidden="true">↓</span></a>
+        <p data-i18n="android.zipText">The build 78 ZIP includes licenses, SPAKE2 sources and relinking tools.</p>
+        <a data-i18n-aria-label="android.zipLabel" data-i18n="android.zip" class="button contrast" href="Astra-1.0.2-Android-build78-Relinking.zip" download aria-label="Download relinking ZIP for Astra Android 1.0.2 (78)">Download relinking ZIP <span aria-hidden="true">↓</span></a>
       </section>
       <section>
         <h2 data-i18n="android.verify">Verify your downloads</h2>
         <p data-i18n="android.package">Package <code>com.astra.phone</code></p>
         <dl class="checksums">
-          <dt data-i18n="android.apkHash">APK · 15,845,198 bytes · SHA-256</dt>
-          <dd><code>346a4093e068a9575a9a84063ad555f135a5d2bc1fe4af865797a1d250a104ba</code></dd>
-          <dt data-i18n="android.zipHash">Relinking ZIP · 286,712 bytes · SHA-256</dt>
-          <dd><code>90a04e7832e32f5056a48f4f903431f48bae71957632f8961e978ec60cc41f36</code></dd>
+          <dt data-i18n="android.apkHash">APK · 23,758,670 bytes · SHA-256</dt>
+          <dd><code>82256d3ab3f4ef96ca09f8a61b0fdec6d8cf7fdbdcc9a6701d2e41adc2465ad5</code></dd>
+          <dt data-i18n="android.zipHash">Relinking ZIP · 286,707 bytes · SHA-256</dt>
+          <dd><code>517a9c8c47ab71b8df49717c9e733fc62f6815cc6c91658d0d8c614f20fac99b</code></dd>
         </dl>
       </section>
       <section>
