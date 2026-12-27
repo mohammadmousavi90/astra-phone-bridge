@@ -85,7 +85,7 @@
       function carryLanguage(lang) {
         for (const a of document.querySelectorAll('a[href]')) {
           if (a.origin !== location.origin || a.hasAttribute('download') ||
-              a.getAttribute('href').startsWith('#') || a.closest('.shot')) continue;
+              a.getAttribute('href').startsWith('#') || a.closest('.shot, .example')) continue;
           const link = new URL(a.href);
           link.searchParams.set('lang', lang);
           a.href = link.href;

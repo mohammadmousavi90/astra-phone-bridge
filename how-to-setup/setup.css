@@ -58,6 +58,7 @@
   line-height: 1.7;
   padding-block: .5rem 2rem;
 }
+.chapter h3[id] { scroll-margin-top: inherit }
 .chapter + .chapter { border-top: 1px solid var(--line); padding-top: 2rem }
 .chapter h2 {
   font-size: clamp(1.48rem, 3vw, 2rem);
